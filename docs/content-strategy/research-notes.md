@@ -75,3 +75,8 @@ Low-ball pricing that escalates on the day is a common complaint (e.g. a magicpi
 - Arabic searches for this niche skew to Saudi results. Dubai demand looks low to moderate (**UNVERIFIED**).
 - Quality Arabic competition is almost non-existent.
 - **Priority:** P3. A small set of pages could rank quickly.
+
+## 10. Pest control (bed bugs)
+- **Verified 4 Dec 2026 (news sources; older reports, so re-check):** Dubai Municipality has told residents not to apply pesticides at home themselves or buy chemicals from individuals, and to use DM-licensed pest control firms. It warned specifically about aluminium phosphide, sold illegally for bed bugs. Residents can check whether a company is licensed via the DM call centre, 800900. Sources: https://www.khaleejtimes.com/uae/dont-bomb-houses-to-kill-pests (2012, updated 2015) and https://gulfnews.com/uae/environment/municipality-urges-caution-in-the-use-of-pesticide-1.1911473
+- Don't publish counts of licensed firms (reports vary: ~115 in 2012, 283 in a 2025 report not read in full).
+
