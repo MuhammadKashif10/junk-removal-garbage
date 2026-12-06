@@ -6,8 +6,8 @@ date: 2026-12-05
 topic: furniture-appliances
 primaryKeyword: "water heater disposal dubai"
 tags: ["water heater disposal dubai", "old geyser removal dubai", "appliance removal dubai"]
-image: /images/blog/appliance-removal-services-dubai.webp
-imageAlt: "Crew loading an old fridge onto a pickup on a Dubai villa street next to a washing machine and AC unit, the same way old units are collected for water heater disposal in Dubai"
+image: /images/blog/water-heater-disposal-dubai.webp
+imageAlt: "Old electric water heater cylinder mounted on a wall beside a window with copper pipes, the kind of tank collected for water heater disposal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/dubai-marina/, /al-barsha/, /junk-removal-jlt/]
 summary:

@@ -6,8 +6,8 @@ date: 2026-12-05
 topic: furniture-appliances
 primaryKeyword: "single item junk removal dubai"
 tags: ["single item junk removal dubai", "one item pickup dubai", "furniture removal dubai"]
-image: /images/blog/sofa-disposal-dubai-2.webp
-imageAlt: "Crew member lifting a single old armchair onto a pickup outside a Dubai apartment building for single item junk removal in Dubai"
+image: /images/blog/single-item-junk-removal-dubai.webp
+imageAlt: "Old cream sofa and armchair left outside a building entrance, waiting for single item junk removal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/junk-removal-jlt/, /jumeirah-village-circle/, /downtown-dubai/]
 summary:
@@ -41,7 +41,7 @@ Single item junk removal works the same way as any other job, just smaller. You 
 3. **We carry it out.** The crew lifts the item from where it is, whether that's a bedroom, balcony or storeroom, and takes it down to the vehicle. You don't need to move it to the ground floor.
 4. **Responsible disposal.** Metal, wood, foam and electronic parts are routed for recycling whenever possible.
 
-![Two crew members loading an old mattress onto a pickup outside a Dubai apartment building](/images/blog/junk-removal-cost-dubai-2.webp)
+![Person carrying a single old mattress overhead along a footpath between apartment buildings](/images/blog/single-item-junk-removal-dubai-2.webp)
 
 ## Which single items do people book us for most?
 
