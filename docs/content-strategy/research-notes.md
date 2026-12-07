@@ -80,3 +80,11 @@ Low-ball pricing that escalates on the day is a common complaint (e.g. a magicpi
 - **Verified 4 Dec 2026 (news sources; older reports, so re-check):** Dubai Municipality has told residents not to apply pesticides at home themselves or buy chemicals from individuals, and to use DM-licensed pest control firms. It warned specifically about aluminium phosphide, sold illegally for bed bugs. Residents can check whether a company is licensed via the DM call centre, 800900. Sources: https://www.khaleejtimes.com/uae/dont-bomb-houses-to-kill-pests (2012, updated 2015) and https://gulfnews.com/uae/environment/municipality-urges-caution-in-the-use-of-pesticide-1.1911473
 - Don't publish counts of licensed firms (reports vary: ~115 in 2012, 283 in a 2025 report not read in full).
 
+
+## 11. Illegal apartment partitions
+- **Verified 7 Dec 2026 (news sources, June 2025):** Dubai Municipality, with the Dubai Land Department and Dubai Civil Defence, ran a field inspection campaign in Al Rigga, Al Muraqqabat, Al Barsha, Al Satwa and Al Raffa to remove non-compliant partitions; it says they raise fire risk and hamper evacuation. Source: https://www.khaleejtimes.com/uae/dubai-illegal-partitioned-rooms-crackdown (23 Jun 2025)
+- A bedroom, living area or balcony divided with wooden or non-fire-rated gypsum boards without a DM permit is an illegal partition; authorities can order removal of all illegal partitions after inspection. The National also reports fines of up to Dh50,000 for unauthorised shared accommodation (Law 26 of 2007, Law 33 of 2008); not used in articles. Source: https://www.thenationalnews.com/news/uae/2025/06/28/dubai-illegal-partition-eviction-room-rent-bed-space (28 Jun 2025)
+- Landlords reported mould and swollen doors from blocked airflow behind partitions (Dubai Marina, Al Barsha). Source: https://www.khaleejtimes.com/uae/dubai-landlords-struggle-renovations-illegal-partitions (26 Jun 2025). Individual renovation costs in that article are anecdotes: don't publish them as typical prices.
+
+## 12. Property sales (vacant possession)
+- Sale handover terms (vacant or tenanted, what's included) are agreed in the sale contract (DLD Form F MoU, prepared by a licensed broker). Exact Form F clause wording **UNVERIFIED** (the DLD PDF couldn't be read), so articles only tell sellers to check handover terms with their broker.
