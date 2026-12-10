@@ -88,3 +88,10 @@ Low-ball pricing that escalates on the day is a common complaint (e.g. a magicpi
 
 ## 12. Property sales (vacant possession)
 - Sale handover terms (vacant or tenanted, what's included) are agreed in the sale contract (DLD Form F MoU, prepared by a licensed broker). Exact Form F clause wording **UNVERIFIED** (the DLD PDF couldn't be read), so articles only tell sellers to check handover terms with their broker.
+
+## 13. Tenant move-out (DEWA, Ejari, deposit)
+- **Verified 10 Dec 2026:** DEWA move-out (deactivation): the DEWA security deposit is adjusted against the final bill; any excess is refunded by IBAN or cheque, and a higher bill must be paid. Fees differ between sources, so link DEWA rather than quoting them. Source: https://dewa.gov.ae/en/about-us/service-guide/consumer-services/move-out
+- Ejari cancellation is a Dubai Land Department service: https://dubailand.gov.ae/en/eservices/tenancy-contract-cancellation-application/ . Guides commonly list the final DEWA bill/clearance and landlord confirmation as documents (e.g. https://www.emirates247.com/uae-guide/how-to-cancel-ejari-in-dubai-documents-fees-online-steps-and-tenancy-rules-explained/4079). Exact current list **not verified on DLD**.
+- District cooling disconnection guide: https://gulfnews.com/living-in-uae/housing/dubai-moving-out-a-guide-to-discontinuing-district-cooling-services-1.1719922563230
+- **Tenant notice period: sources conflict.** Portals say 60–90 days; Gulf News and The National say Law 33 of 2008 removed the tenant's statutory 90-day non-renewal notice. Articles say "your contract sets it" and link DLD. Landlords' 90-day notice for rent changes is clearer (Article 14).
+- Rent deposit: landlord refunds it, less legitimate deductions; disputes go to the Rental Disputes Center. Source: https://www.propertyfinder.ae/blog/how-to-get-your-security-deposit-back/ . Deposit percentage caps reported by some portals are **unverified**; not used.
