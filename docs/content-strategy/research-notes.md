@@ -95,3 +95,8 @@ Low-ball pricing that escalates on the day is a common complaint (e.g. a magicpi
 - District cooling disconnection guide: https://gulfnews.com/living-in-uae/housing/dubai-moving-out-a-guide-to-discontinuing-district-cooling-services-1.1719922563230
 - **Tenant notice period: sources conflict.** Portals say 60–90 days; Gulf News and The National say Law 33 of 2008 removed the tenant's statutory 90-day non-renewal notice. Articles say "your contract sets it" and link DLD. Landlords' 90-day notice for rent changes is clearer (Article 14).
 - Rent deposit: landlord refunds it, less legitimate deductions; disputes go to the Rental Disputes Center. Source: https://www.propertyfinder.ae/blog/how-to-get-your-security-deposit-back/ . Deposit percentage caps reported by some portals are **unverified**; not used.
+
+## 14. Move-out permits
+- **Checked 11 Dec 2026 (property portals, not developer sites; moderate confidence):** many Dubai towers and gated communities require a move-in/move-out permit from building management or the master developer. Emaar: Emaar One app or Emaar community portal (Sakani) — https://www.bayut.com/mybayut/emaar-move-in-out-permit ; Dubai Properties: RealConnect app — https://www.bayut.com/mybayut/move-in-out-permit-dubai-properties/ ; Nakheel guide — https://www.dubizzle.com/blog/property/nakheel-move-in-move-out-permit/
+- Commonly listed tenant documents: Ejari and Emirates ID (some sources add a termination letter / landlord confirmation). Property Finder says the move-out permit is only issued once community service fees and dues are paid — https://www.propertyfinder.ae/blog/how-to-get-your-move-inout-permit-in-dubai
+- Permit fees and refundable lift deposits vary by source and building: **not published**.
