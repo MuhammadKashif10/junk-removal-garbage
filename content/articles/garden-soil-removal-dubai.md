@@ -24,7 +24,7 @@ faq:
   - q: "Can excess garden soil or stones be placed into residential community waste bins?"
     a: "No. Discarding dense topsoil, excavated sand, or decorative pebbles into green residential garbage bins or communal waste rooms is strictly prohibited. Heavy earth breaks mechanical bin lifters and violates master developer bylaws, attracting community violation notices and municipal fines starting from AED 500 up to AED 10,000 under Law No. 18 of 2024."
   - q: "What happens to the garden soil, sand, and gravel after collection?"
-    a: "All soil and aggregate collected by our teams is transported to licensed recovery depots. Clean, fertile topsoil and potting compost are routed to regional organic composting and agricultural soil blending yards. Excavated desert sand, subsoil, and crushed gravel are screened and repurposed as structural backfill and grading material for civil engineering projects across Dubai."
+    a: "We keep soil, sand and gravel separate from other waste and take them to licensed facilities for reuse or recovery whenever possible, instead of landfill. Clean loads are the easiest to reuse, so remove plastic edging, pipe and broken pavers where you can. We take those away in the same visit as a separate load."
   - q: "How is pricing calculated for garden soil removal in Dubai?"
     a: "Pricing is based on the total volume and weight of the soil (measured by truck loads or bag counts), whether earth is already bagged or loose, and the distance from your garden gate to our truck. We confirm a clear, transparent price upfront when you send photos or video of the soil pile via WhatsApp to +971 55 765 1866, with zero hidden labour fees."
 ---
@@ -107,7 +107,7 @@ Dumping excess soil or gravel onto open desert plots, road verges, or public ope
 | **Dust suppression** | Loose soil blowing across neighbour properties and pools | Heavy woven polypropylene sacks and windproof tarpaulin covers |
 | **Physical capability** | Slow progress and leaving half-finished heaps on site | High-stamina, fit crews equipped with square shovels and wheelbarrows |
 | **Site completion** | Leaving muddy ruts and scattered stones behind | Thorough soil raking, paver sweeping, and water washdown |
-| **Material destination** | Illegally dumping earth in nearby empty desert plots | Delivery to licensed soil composting and grading depots |
+| **Material destination** | Illegally dumping earth in nearby empty desert plots | Sorted and taken to licensed facilities, recovered whenever possible |
 | **Pricing clarity** | Escalating cash demands once soil weight is realized | Transparent, fixed price confirmed before dispatch via WhatsApp |
 
 <!-- cta -->
@@ -123,17 +123,19 @@ Soil removal costs are determined by the physical volume, soil weight, and site 
 
 To receive an accurate, upfront price tailored to your garden soil project, message photos or video of the soil pile to our team on WhatsApp at +971 55 765 1866.
 
-## Sustainable soil reuse and land grading in Dubai
+## Soil recycling in Dubai
 
-Discarding fertile soil in landfills depletes valuable organic resources. Our waste management practices prioritize responsible material recovery:
+Clean soil, sand and gravel are some of the easiest landscaping materials to reuse. Screened soil can go back into landscaping, and sand and gravel can be used as fill or for levelling ground. **What decides whether a load can be reused is how clean it is**, not how much there is.
 
-### Agricultural blending and composting
+### What keeps soil recyclable
 
-Clean organic topsoil, sweet sand, and peat moss compost collected from residential villas are transported to licensed soil processing and composting facilities. The material is screened to remove stones and debris, enriched with natural compost, and re-blended into high-nutrient landscaping soils for commercial nursery cultivation and civic beautification projects across the UAE.
+- **Keep it separate.** Soil bagged on its own can go to a licensed facility for reuse or recovery. The same soil mixed into general household junk usually can't.
+- **Pull out the obvious contaminants.** Plastic edging, irrigation pipe, weed membrane, broken pavers and concrete lumps make soil harder to reuse. Set them aside, and we take them in the same visit as a separate load.
+- **Tell us about anything unusual.** Soil from around a fuel tank, a workshop floor or a chemical store isn't ordinary garden soil. We don't handle hazardous materials, so mention it before booking.
 
-### Civil engineering backfill and desert grading
+### Where your soil goes
 
-Excavated desert sand, dense subsoil, and natural gravel are diverted to approved civil construction and infrastructure grading sites. Screened aggregate serves as structural backfill around underground utilities, pipeline trenches, and site levelling projects, supporting Dubai's environmental sustainability objectives.
+We sort every load at collection and take clean soil, sand and gravel to licensed facilities for recovery whenever possible, rather than sending them to landfill with mixed waste. Roots and green waste go with [garden waste](/services/yard-garden-waste-cleanup/), and broken concrete or pavers go with construction waste. If your project also involves lifting old turf, our guide to [artificial grass removal in Dubai](/artificial-grass-removal-dubai/) explains how turf and its sand infill are handled.
 
 ## Dubai areas we cover for garden soil removal
 

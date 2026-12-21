@@ -40,6 +40,10 @@
       {
         "q": "Do I need to be at home when your crew arrives in Business Bay?",
         "a": "Not always. Some residents arrange access through a concierge, a friend or their property manager. Whether contractors can enter without the resident present depends on the building, so check with your building management first. Once access is confirmed, we just need clear instructions on which items to take and which to leave."
+      },
+      {
+        "q": "Is there free junk collection in Business Bay?",
+        "a": "Dubai Municipality offers a free bulky waste collection for household furniture, appliances and electronics, requested on WhatsApp at 800900. It runs to the municipality's schedule, doesn't cover office clear-outs or renovation waste, and residents of some development zones can't apply, so check eligibility first. A private pickup suits office jobs, carrying items down from a high floor, or a fixed handover date."
       }
     ],
     "imageAlt": "Junk removal crew loading old office chairs into a white pickup truck beside a canal-side tower in Business Bay",
@@ -730,6 +734,10 @@
       {
         "q": "Can I arrange a collection while I am away or at work?",
         "a": "Yes, provided someone can let the crew in, for example a neighbour, nanny, housekeeper or property manager, and community entry has been arranged. Agree the item list and price with us beforehand using photos, and the crew will clear exactly what was agreed, leaving everything else untouched."
+      },
+      {
+        "q": "Is there free junk collection in DAMAC Hills?",
+        "a": "Dubai Municipality offers a free bulky waste collection for household furniture, appliances and electronics, requested on WhatsApp at 800900. It runs to the municipality's schedule, doesn't cover renovation or garden waste, and residents of some development zones can't apply, so check eligibility with the municipality first. A private pickup suits garage clear-outs, garden waste and mixed loads, or a fixed moving date."
       }
     ],
     "imageAlt": "Junk removal workers loading children's furniture and bikes from a townhouse garage in DAMAC Hills, Dubai",
@@ -1420,6 +1428,10 @@
       {
         "q": "Our logistics team has piles of packaging waste. Can you remove it?",
         "a": "Yes. Cardboard boxes, plastic wrap, foam, wooden crates and broken pallets can all be collected in one run. Flattening cardboard and bagging loose film before we arrive helps fit more into each load. Cardboard and wood are recycled whenever possible, and the price is agreed before any loading begins."
+      },
+      {
+        "q": "Is there free junk collection in Jebel Ali?",
+        "a": "Dubai Municipality's free bulky waste collection (requested on WhatsApp at 800900) is for household furniture, appliances and electronics, so it may help residents of Jebel Ali Village or Jebel Ali Gardens. Residents of free zones can't apply, and it doesn't cover business waste, so warehouses, logistics yards and free zone companies need a private collection."
       }
     ],
     "imageAlt": "Junk removal in Jebel Ali: crew loading broken pallets and metal racking outside an industrial warehouse",

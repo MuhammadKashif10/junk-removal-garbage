@@ -24,6 +24,8 @@ faq:
     a: "Access is part of the price we give you, not an add-on on the day. Tell us the floor, whether there's a service lift, and how far the truck can park from your door. If the details are accurate, the price we agree is the price you pay."
   - q: "Does same-day junk removal cost more?"
     a: "Urgency can affect the price because the crew and truck have to be fitted around existing bookings. If your date is flexible, mention it when you send your photos. Same-day or next-day collection is available across Dubai when you need it, and you will know the price before we confirm the booking."
+  - q: "Is there a minimum charge for junk removal?"
+    a: "Many junk removal services price small jobs as a minimum load, because the truck, crew and travel are needed however little goes. So one chair costs more per item than a full load, even though the total is lower. Send a photo of the item with your area and floor, and we'll give you the exact price before booking. If you have a few small things, adding them to the same visit is usually better value."
   - q: "Is there a free way to get rid of junk in Dubai?"
     a: "Dubai Municipality runs a free bulky waste collection for used furniture and appliances, requested on WhatsApp at 800900. It doesn't cover every community or renovation waste, and you work to its schedule. A private service costs money but collects from inside your home, on your timing."
 draft: false
@@ -81,6 +83,19 @@ Responsible disposal isn't free. Items are sorted, and metal, wood, electronics 
 ### Location within Dubai
 
 We cover all Dubai areas, so your location rarely changes much on its own. What changes the price is what the location means for access: a tower in [Dubai Marina](/dubai-marina/) with a busy loading bay is a different job from a townhouse with a driveway.
+
+### At a glance: what affects the price
+
+| Factor | Usually lowers the price | Usually raises the price |
+|---|---|---|
+| Volume | One item or a few small pieces | A full room, apartment or villa |
+| Item type | Light boxes and soft furnishings | Heavy appliances, bulky wardrobes, renovation waste |
+| Access | Ground floor or a service lift, truck parked close by | Stairs only, long carry from the door, booked lift slots |
+| Timing | Flexible date | Same-day collection fitted around existing bookings |
+| Mix of items | One kind of item | Furniture, appliances and debris in one load needing sorting |
+| Preparation | Items gathered in one place, dismantled where possible | Items spread across rooms, cupboards still full |
+
+Only have one thing to go? Our guide to [single item junk removal in Dubai](/single-item-junk-removal-dubai/) explains how one-item pickups are priced. For bigger loads, compare the options in the [junk removal vs skip hire](#junk-removal-vs-skip-hire-in-dubai-which-costs-less) section below.
 
 ## How do typical job types compare?
 

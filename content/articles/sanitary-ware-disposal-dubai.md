@@ -25,6 +25,8 @@ faq:
     a: "No. Discarding heavy vitreous china toilets, ceramic basins, or pedestal sinks into residential garbage chutes or communal waste rooms is strictly illegal. Vitreous china easily shatters into razor-sharp shards, endangering maintenance staff and blocking chutes, resulting in building management fines starting from AED 500 up to AED 2,500 under community rules."
   - q: "What happens to old porcelain sinks and toilets after collection?"
     a: "All collected sanitary ware is transported directly to licensed recycling depots in Al Quoz. Vitreous china and porcelain fixtures are crushed into inert mineral aggregate for road-base construction and civil engineering sub-bases. Any attached brass mixer taps, chrome waste pop-ups, and stainless steel braided hoses are separated for scrap metal reclamation."
+  - q: "When should I book collection during a bathroom refit, and do I need building approval?"
+    a: "Book the pickup for the day the old fixtures come out, so toilets and basins aren't left in the corridor or on the balcony. In apartment buildings, check with building management before the refit starts: many buildings ask for approval for renovation work, set the hours it can happen, and need the service lift booked for removals. Tell us the approved time slot and we'll plan around it."
   - q: "How is pricing calculated for sanitary ware disposal in Dubai?"
     a: "Pricing depends on the number of fixtures (e.g. a single toilet, a twin basin vanity, or three full bathroom suites), floor level, elevator access, and your location in Dubai. We provide clear, transparent pricing upfront when you send photos of your disconnected items via WhatsApp to +971 55 765 1866, with zero hidden stair or disposal fees."
 ---

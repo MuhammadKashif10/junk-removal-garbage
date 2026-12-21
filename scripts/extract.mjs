@@ -145,6 +145,7 @@ const COPY_FIXES = [
   [/You'll receive a clear quote before we begin any work/g, "You'll know the price before we begin any work"],
   [/Get upfront quotes for construction waste, household junk, and furniture disposal before we start any work\./g, 'Pricing for construction waste, household junk, and furniture disposal is agreed upfront, before we start any work.'],
   // GSC review (Dec 2026): "rubbish removal dubai" had 81 impressions and no target page; same meaning, no new claim.
+  [/Villa Junk Removal in The Meadows & Springs Communities/g, 'Villa Junk Removal in The Springs & The Meadows'],
   [/Fast, insured junk removal service in Dubai and cleanup solutions for all Dubai homes and businesses\./g, 'Fast, insured junk and rubbish removal across Dubai for homes and businesses: household junk, furniture, appliances, construction and garden waste.'],
 ];
 const fix = (s) => COPY_FIXES.reduce((acc, [re, rep]) => acc.replace(re, rep), str(s));

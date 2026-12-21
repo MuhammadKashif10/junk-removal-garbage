@@ -51,7 +51,7 @@ Our removal crews handle all residential and commercial countertop materials, is
 
 - **Natural granite countertops:** Heavy 20mm and 30mm solid granite worktops, polished granite breakfast bars, outdoor barbecue stone counters, and splashback panels.
 - **Engineered quartz slabs:** Caesarstone, Silestone, and composite resin quartz countertops, waterfall island ends, and engineered stone vanity tops.
-- **Natural marble and travertine surfaces:** Polished Carrara, Statuario, Crema Marfil, and travertine vanity slabs, bathroom splash panels, and decorative stone plinths.
+- **Natural marble and travertine surfaces:** Polished Carrara, Statuario, Crema Marfil, and travertine vanity slabs, bathroom splash panels, and decorative stone plinths. If the vanity basin and toilet are coming out too, see our guide to [sanitary ware disposal in Dubai](/sanitary-ware-disposal-dubai/).
 - **Solid surface acrylic and Corian worktops:** Seamless acrylic resin counters, integrated Corian sinks, thermoformed curved surfaces, and reception counter caps.
 - **Porcelain and sintered stone slabs:** Ultra-compact Dekton, Neolith, and large-format porcelain slabs stripped during modern kitchen de-fits.
 - **Laminate and butcher block counters:** Postformed laminate worktops with chipboard cores, solid oak butcher blocks, and bamboo kitchen counters.

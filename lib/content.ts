@@ -274,8 +274,10 @@ export function areaImageFor(p: Page): (ImageRef & { credit?: string }) | null {
 export const isAreaPage = (p: Page) => areaPages.some((a) => a.id === p.id);
 
 /** Human name for a location page, e.g. "Dubai Marina", "The Meadows & Springs". */
+// GSC review (Dec 2026): searchers type "The Springs" and "The Meadows" separately, so name both in full.
+const AREA_NAME_OVERRIDES: Record<string, string> = { '/the-meadows-springs/': 'The Springs & The Meadows' };
 export const areaName = (p: Page) =>
-  p.title.replace(/^Junk Removal\s+/i, '').replace(' / ', ' & ');
+  AREA_NAME_OVERRIDES[p.path] ?? p.title.replace(/^Junk Removal\s+/i, '').replace(' / ', ' & ');
 
 export function pageSeoFor(path: string, fallback: { title: string; description: string }) {
   const area = areaContent[trimSlashes(path)];
@@ -356,7 +358,8 @@ export const formatDate = (iso: string) =>
 import localContentData from '@/content/local-content.json';
 import serviceContentData from '@/content/service-content.json';
 
-export type LocalContent = { heading: string; paragraphs: string[]; tips: string[]; jobs: string[]; nearby: string[]; faq: FaqItem[] };
+/** `guides`: article slugs pinned first in the area page's Guides section. */
+export type LocalContent = { heading: string; paragraphs: string[]; tips: string[]; jobs: string[]; nearby: string[]; faq: FaqItem[]; guides?: string[] };
 /** `guides`: article slugs pinned first in the service page's Guides section (main article for each sub-topic). */
 export type ServiceContent = { pricing: string[]; notTaken: string[]; faq: FaqItem[]; guides?: string[] };
 

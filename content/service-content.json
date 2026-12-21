@@ -44,6 +44,7 @@
     ]
   },
   "/services/yard-garden-waste-cleanup/": {
+    "guides": ["garden-soil-removal-dubai", "artificial-grass-removal-dubai", "tree-branch-removal-dubai"],
     "pricing": ["Volume of green waste (bags, a load or a full clear-up)", "Type — branches and palm fronds versus leaves and clippings", "Access to the garden and distance to the truck", "Whether other items (outdoor furniture, junk) go in the same visit"],
     "notTaken": ["Garden chemicals, fertilisers and pesticides", "Soil contaminated with chemicals or oil", "Hazardous materials"],
     "faq": [

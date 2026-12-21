@@ -4,7 +4,7 @@ import { Icon } from '@/components/Icon';
 import { AreasBlock, MapEmbed, PostGrid, blocksOf } from '@/components/sections';
 import { Breadcrumbs, CallButtons, Faq, JsonLd, PromiseStrip, QuoteSection, SectionHead } from '@/components/ui';
 import { services } from '@/lib/catalog';
-import { areaImageFor, areaName, areaPages, defaultFaq, guidesFor, localContentFor, nearbyAreas, type Page } from '@/lib/content';
+import { areaImageFor, areaName, areaPages, defaultFaq, getPosts, guidesFor, localContentFor, nearbyAreas, type Page } from '@/lib/content';
 import { breadcrumbLd, faqLd, graph, serviceLd } from '@/lib/seo';
 
 export function AreaTemplate({ page, description }: { page: Page; description: string }) {
@@ -16,7 +16,10 @@ export function AreaTemplate({ page, description }: { page: Page; description: s
   // Unique per-area FAQ (falls back to the general FAQ only if no local content exists).
   const faq = local?.faq?.length ? local.faq : defaultFaq;
   const features = blocksOf(page, 'feature');
-  const guides = guidesFor({ area: page.path });
+  // Pinned guides (local-content.json `guides`) first, then the best automatic matches.
+  const posts = getPosts();
+  const pinned = (local?.guides ?? []).map((slug) => posts.find((p) => p.path === `/${slug}/`)).filter((p): p is (typeof posts)[number] => !!p);
+  const guides = [...pinned, ...guidesFor({ area: page.path }, 3 + pinned.length).filter((p) => !pinned.some((x) => x.path === p.path))].slice(0, pinned.length ? Math.max(3, pinned.length) : 3);
   const nearby = nearbyAreas(page, 8);
   // Antigravity photo for this area if available, otherwise the page's original hero image.
   const areaImage = areaImageFor(page);

@@ -228,6 +228,19 @@ export function ServiceAreasTemplate({ page, description }: { page: Page; descri
       </PageHeader>
       <section className="py-16 sm:py-24">
         <div className="container-x">
+          <div className="prose-content mb-10 max-w-3xl">
+            <p>
+              We collect junk from homes and businesses across {areaPages.length} Dubai communities, and each region brings its own kind of job. In
+              the towers of Dubai Marina, JLT and JBR, and around Downtown, Business Bay and DIFC, most collections come down a service lift in a time
+              slot the building sets. In the villa communities, such as Arabian Ranches, The Springs, The Meadows, Emirates Hills and DAMAC Hills, the
+              work is garages, gardens and full clear-outs.
+            </p>
+            <p>
+              In Deira, Bur Dubai and Al Karama we work around older low-rise buildings, busy streets and tight parking. In Al Quoz, Jebel Ali and
+              Dubai Investments Park, jobs are more often warehouses, workshops and fit-out waste. Find your community below for local access tips and
+              common jobs there, or call or WhatsApp us if it isn’t listed: we cover all of Dubai.
+            </p>
+          </div>
           <nav aria-label="Jump to region" className="flex flex-wrap gap-2">
             {groups.map((g) => (
               <a key={g.id} href={`#region-${g.id}`} className="inline-flex min-h-10 items-center gap-2 rounded-full border border-ink-200 bg-white px-4 text-sm font-medium text-ink-700 hover:border-ink-900">

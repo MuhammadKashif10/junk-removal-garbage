@@ -15,14 +15,14 @@ summary:
   - "Professional artificial grass removal in Dubai covers mechanical turf cutting, silica sand infill handling, and licensed UAE recycling."
   - "We clear deteriorated synthetic villa lawns, pet-worn turf, rooftop putting greens, glued terrace carpets, and shock-pad underlays."
   - "Our team protects underground irrigation pipes, electrical garden wiring, and decorative perimeter borders during mechanical uplift."
-  - "All stripped polymer yarns, latex backing rolls, and sorted silica infill are delivered to certified material recovery facilities."
+  - "All stripped polymer yarns, latex backing rolls, and sorted silica infill are taken to licensed facilities and recycled whenever possible."
 faq:
   - q: "Why is artificial grass so heavy and difficult to lift from a villa garden?"
     a: "Standard synthetic turf is installed with dense silica sand infill brushed between the polymer blades to keep them upright and weighed down. Infill typically weighs between 10 kg and 25 kg per square metre. An average 100-square-metre villa lawn can weigh upwards of two tonnes when saturated with dust or residual moisture, requiring mechanical strip-slicing and multi-crew heavy lifting."
   - q: "Do you remove artificial grass glued directly to concrete or terrace tiles?"
     a: "Yes. Many townhouse courtyards, penthouse balconies, and swimming pool surrounds feature synthetic grass bonded directly to concrete slabs or exterior tiles using polyurethane adhesive. Our removal crew uses heavy-duty floor scrapers and mechanical stripping blades to shear the backing clean without cracking the underlying subfloor or damaging waterproofing membranes."
-  - q: "Will artificial grass removal satisfy developer tenancy handover requirements?"
-    a: "Yes. Major Dubai master developers such as Emaar, Nakheel, and Damac require tenants to restore villa gardens to their original handover condition before releasing security deposits. If you installed artificial turf during your tenancy, leaving sun-baked or discoloured turf often triggers heavy landlord deductions. We completely clear the turf, fasteners, and underlay, leaving your outdoor space clean."
+  - q: "Can you remove turf with sand infill from a rental villa before handover?"
+    a: "Yes. Check your tenancy contract and ask your landlord whether the turf should be removed or left in place first, as some landlords want it kept. If it has to go, we cut it into strips rolled grass-in so most of the sand infill stays inside, lift the pins and weed membrane, and take any loose infill or soil left behind. Book a few days before the inspection and send photos of the garden and side access for a clear price."
   - q: "Does Dubai Municipality free bulky waste collection accept old artificial grass?"
     a: "No. Dubai Municipality's free bulk waste service via WhatsApp 800900 explicitly excludes landscaping waste, construction debris, and renovated garden materials. Municipal crews do not enter private villa grounds or carry out physical excavation. Discarding bulky synthetic turf rolls beside residential communal bins violates municipal waste laws and attracts steep fines."
   - q: "What happens to the synthetic turf rolls after your team collects them?"
@@ -84,7 +84,7 @@ Modern villa gardens in [Arabian Ranches](/arabian-ranches/) and [The Meadows & 
 
 ### Tenancy handover restoration and developer compliance
 
-Under standard lease contracts regulated by RERA and enforced by community developers, tenants must surrender their villas in clean, approved handover condition. If you installed artificial grass over original desert sand, natural soil, or concrete paving without landlord approval, leaving degraded green turf behind can lead to immediate security deposit withholdings. Our crew strips away all turf layers, lifts the weed barrier fabric, extracts all retaining pins, and leaves the earth cleanly graded and swept, ensuring you pass your move-out inspection without friction.
+Under standard lease contracts regulated by RERA and enforced by community developers, tenants must surrender their villas in clean, approved handover condition. If you installed artificial grass over original desert sand, natural soil, or concrete paving without landlord approval, leaving degraded green turf behind can lead to immediate security deposit withholdings. Our crew strips away all turf layers, lifts the weed barrier fabric, extracts all retaining pins, and leaves the earth cleanly graded and swept. If sand infill or old soil is left over after the turf is gone, see our guide to [garden soil removal in Dubai](/garden-soil-removal-dubai/), which we can clear in the same visit.
 
 <!-- cta -->
 

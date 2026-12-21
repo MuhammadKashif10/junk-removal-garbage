@@ -53,7 +53,7 @@ Home remodelling, kitchen upgrades, and commercial fit-outs create diverse waste
 - **Masonry, screed, and ceramics:** Smashed floor and wall tiles, ceramic porcelain offcuts, bathroom screed, marble offcuts, bricks, and concrete blocks.
 - **Drywall and ceiling systems:** Gypsum plasterboard panels, ceiling tiles, metal stud framing, aluminium furring channels, and acoustic insulation batts.
 - **Carpentry and joinery waste:** Timber studs, skirting boards, architraves, MDF panelling, laminate flooring underlay, and damaged wooden doors.
-- **Sanitaryware and plumbing remnants:** Porcelain sinks, cracked toilet bowls, acrylic shower pans, PVC drainage pipes, and brass mixer taps.
+- **Sanitaryware and plumbing remnants:** Porcelain sinks, cracked toilet bowls, acrylic shower pans, PVC drainage pipes, and brass mixer taps. Our guide to [sanitary ware disposal in Dubai](/sanitary-ware-disposal-dubai/) covers how bathroom fixtures are prepared and collected.
 - **Packaging and site consumables:** Cardboard packaging boxes, heavy plastic protective film, empty compound buckets, masking tape, and drop cloths.
 
 ```

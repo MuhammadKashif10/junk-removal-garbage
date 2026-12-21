@@ -1,6 +1,6 @@
 ---
 title: "BBQ Grill Removal in Dubai: Outdoor Barbecue & Smoker Disposal"
-seoTitle: "BBQ Grill Removal Dubai | Outdoor Barbecue & Smoker Disposal"
+seoTitle: "BBQ Grill Removal Dubai | Gas & Charcoal Grill Pickup"
 description: "BBQ grill removal in Dubai: rusted gas barbecues, charcoal smokers and outdoor kitchen grills collected and recycled where possible. Call +971 55 765 1866."
 date: 2026-10-28
 topic: furniture-appliances
@@ -19,6 +19,8 @@ summary:
 faq:
   - q: "Do I need to disconnect the gas cylinder before you collect the barbecue?"
     a: "Yes. For safety and fire regulation compliance across Dubai, any connected LPG propane cylinder (such as Emirates Gas or Lootah BCG cylinders) must be uncoupled and removed by the homeowner before collection. Our team cannot transport pressurized gas cylinders in standard junk removal trucks. Once disconnected, our crew handles all physical lifting and transport of the grill."
+  - q: "What should I do with the gas cylinder once it's disconnected?"
+    a: "Keep it upright, outdoors or in a ventilated spot away from heat and direct sun, with the valve closed, and never put it in a household bin or bin room. Ask your gas supplier about returning or exchanging it, since cylinders usually belong to the supplier's exchange system. If you smell gas, don't use the grill, and contact your supplier before anyone moves it."
   - q: "Can you remove heavy ceramic kamado grills or stone barbecue stations?"
     a: "Yes. Ceramic kamado cookers (like Big Green Egg or Kamado Joe) weigh well over 100 kg and can easily crack if mishandled or dropped on stone pavers. Our crew uses heavy-duty lifting harnesses and padded dollies to secure ceramic bodies and carry them safely down garden paths without damaging patio stone or surrounding landscaping."
   - q: "Does Dubai Municipality free bulky waste collection accept old BBQ grills?"

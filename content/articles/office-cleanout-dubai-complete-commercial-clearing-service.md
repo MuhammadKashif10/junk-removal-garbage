@@ -25,7 +25,7 @@ faq:
   - q: "How is office clearance priced in Dubai?"
     a: "The price depends on the amount and type of material, the floor and service lift access, the distance to loading, and the time available for collection. Send wide photos of every room plus close-ups of bulky items, and tell us your building and deadline. We confirm clear pricing before work starts; there is no published flat price for every office."
   - q: "Can you clear an office in Downtown Dubai or Al Barsha?"
-    a: "Yes, we serve offices across Dubai, including Downtown Dubai and Al Barsha. Access arrangements differ from one tower or business building to another, so share the loading bay location, any security registration requirements and the service lift booking window. That helps us plan the visit and avoid delays on the day."
+    a: "Yes, we serve offices across Dubai, including Business Bay, Downtown Dubai and Al Barsha. Access arrangements differ from one tower or business building to another, so share the loading bay location, any security registration requirements and the service lift booking window. That helps us plan the visit and avoid delays on the day."
 replaces: true
 redirectFrom: [office-junk-removal-dubai]
 draft: false
@@ -82,7 +82,7 @@ Access affects the work too. A long walk from suite to service lift, a narrow co
 
 **In many Dubai commercial buildings, the building decides when and how bulky items may move.** Ask the facilities team about a service lift slot, loading bay reservation, contractor entry details and any protection required for floors or lift walls. Rules vary by property, so confirm the current requirements for your own building.
 
-In a [Downtown Dubai office](/downtown-dubai/), the loading route may run through a shared basement and a booked goods lift. In an [Al Barsha business building](/al-barsha/), the issue may be parking or a short loading window. Neither location alone predicts the work; the actual door-to-vehicle route does. Send a quick photo or description of that route when arranging collection.
+In a [Downtown Dubai office](/downtown-dubai/), the loading route may run through a shared basement and a booked goods lift. In an [Al Barsha business building](/al-barsha/), the issue may be parking or a short loading window. In a [Business Bay](/junk-removal-business-bay/) mixed-use tower, office removals may share a service lift with residents. Neither location alone predicts the work; the actual door-to-vehicle route does. Send a quick photo or description of that route when arranging collection.
 
 If the office is on multiple floors, plan where removed items can wait without blocking corridors or fire exits. Ask security whether the vehicle needs pre-registration. Keep a contact person available on site to decide about unexpected items and sign off when the agreed rooms are empty.
 

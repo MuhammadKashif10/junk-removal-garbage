@@ -54,7 +54,7 @@ Our experienced clearance teams handle all categories of residential, commercial
 - **Natural stone tiling:** Marble floor tiles, polished granite kitchen offcuts, limestone pavers, slate tiles, and travertine bathroom cladding.
 - **Mosaic and specialty tiles:** Glass swimming pool mosaics, terracotta roof tiles, quarry tiles, and decorative ceramic borders.
 - **Mortar and substrate debris:** Chipped cement screed, hardened tile adhesive (thinset mortar), dry grout rubble, and broken plaster backing boards (see our comprehensive guide on [renovation waste removal in Dubai](/renovation-waste-removal-dubai/)).
-- **Sub-floor and sanitaryware:** Old tile underlayment, waterproofing membranes, broken ceramic sinks, and discarded bathtubs (learn more about our [bathtub disposal in Dubai](/bathtub-disposal-dubai/)).
+- **Sub-floor and sanitaryware:** Old tile underlayment, waterproofing membranes, broken ceramic sinks, and discarded bathtubs (learn more about our [bathtub disposal in Dubai](/bathtub-disposal-dubai/), and see our guide to [sanitary ware disposal in Dubai](/sanitary-ware-disposal-dubai/) for toilets and basins).
 - **Packaging and installation scrap:** Plastic tile spacers, empty grout tubs, adhesive sacks, and cardboard packaging boxes.
 
 > **Important:** While our crew handles all varieties of heavy masonry debris, ceramic shards, and concrete rubble, we do not transport hazardous chemical liquids, liquid solvent-based sealers, or wet uncured paints. Ensure wet paints and hazardous liquids are separated prior to our arrival.
