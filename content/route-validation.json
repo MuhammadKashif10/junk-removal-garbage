@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T15:00:01.327Z",
-  "base": "http://localhost:3000",
+  "checkedAt": "2026-12-21T12:25:10.550Z",
+  "base": "http://localhost:3123",
   "total": 62,
   "pages": 24,
   "posts": 38,
@@ -12,23 +12,23 @@
     "OK  /services/not-a-service/ -> 404",
     "OK  /blog/page/99/ -> 404",
     "OK  /blog/page/2/ -> 200",
-    "OK  /blogs/page/2/ -> 200",
-    "OK  /blogs/page/99/ -> 404",
+    "OK  /blogs/page/2/ -> 308 /blog/page/2/",
+    "OK  /blogs/page/1/ -> 308 /blog/",
     "OK  /about-us -> 308 /about-us/",
     "OK  /contact-us/ -> 308 /contact/",
-    "OK  /dubai-waste-collection-services-reliable-solutions-for-homes-businesses/ -> 308 /dubai-waste-collection-services/",
+    "OK  /dubai-waste-collection-services-reliable-solutions-for-homes-businesses/ -> 308 /garbage-pickup-dubai/",
     "OK  /?p=6757 -> 308 /commercial-junk-removal/",
     "OK  /sitemap.xml -> 200",
     "OK  /robots.txt -> 200",
     "OK  /feed/ -> 200",
-    "OK  /category/junk-removal-in-dubai/ -> 200",
-    "OK  /wp-content/uploads/2025/12/logo-1.png -> 200"
+    "OK  /category/junk-removal-in-dubai/ -> 308 /blog/",
+    "OK  /furniture-removal-dubai-fast-professional-old-furniture-removal-services/ -> 308 /services/furniture-appliance-disposal/"
   ],
   "results": [
     {
       "type": "page",
       "path": "/",
-      "title": "Junk Removal Dubai | Same-Day Waste &amp; Furniture Removal",
+      "title": "Junk Removal Dubai | Same-Day Rubbish &amp; Furniture Pickup",
       "status": 200,
       "issues": []
     },
@@ -77,8 +77,8 @@
     {
       "type": "page",
       "path": "/blogs/",
-      "title": "Blogs | Junk Removal &amp; Waste Management Articles – Dubai",
-      "status": 200,
+      "title": "(merged → /blog/)",
+      "status": 308,
       "issues": []
     },
     {
@@ -91,49 +91,49 @@
     {
       "type": "page",
       "path": "/dubai-marina/",
-      "title": "Junk Removal Dubai Marina | Apartment &amp; Tower Cleanouts",
+      "title": "Junk Removal Dubai Marina | Same-Day Apartment Pickups",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/jumeirah-village-circle/",
-      "title": "Junk Removal JVC | Jumeirah Village Circle Waste Removal",
+      "title": "Junk Removal JVC | Same-Day Collection From Any Floor",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/arabian-ranches/",
-      "title": "Junk Removal Arabian Ranches | Villa Waste Removal",
+      "title": "Junk Removal Arabian Ranches | Same-Day Villa Pickups",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/palm-jumeirah/",
-      "title": "Junk Removal Palm Jumeirah | Villa &amp; Apartment Cleanouts",
+      "title": "Junk Removal Palm Jumeirah | Same-Day Villa &amp; Apartment",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/downtown-dubai/",
-      "title": "Junk Removal Downtown Dubai | Apartments &amp; Offices",
+      "title": "Junk Removal Downtown Dubai | Same-Day Tower Pickups",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/al-barsha/",
-      "title": "Junk Removal Al Barsha | Homes &amp; Businesses",
+      "title": "Junk Removal Al Barsha | Apartments, Villas &amp; Offices",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/al-quoz/",
-      "title": "Construction Waste Removal Al Quoz | Industrial Junk",
+      "title": "Junk Removal Al Quoz | Warehouse, Workshop &amp; Home Clear-Outs",
       "status": 200,
       "issues": []
     },
@@ -147,14 +147,14 @@
     {
       "type": "page",
       "path": "/the-meadows-springs/",
-      "title": "Junk Removal The Meadows &amp; Springs | Villa Cleanouts",
+      "title": "Junk Removal The Springs &amp; Meadows | Villa Clear-Outs",
       "status": 200,
       "issues": []
     },
     {
       "type": "page",
       "path": "/service-areas/",
-      "title": "Junk Removal Service Areas Across Dubai",
+      "title": "Junk Removal Service Areas | 43 Dubai Communities",
       "status": 200,
       "issues": []
     },
@@ -217,7 +217,7 @@
     {
       "type": "post",
       "path": "/professional-junk-removal-service-dubai/",
-      "title": "(merged → /professional-junk-removal/)",
+      "title": "(merged → /)",
       "status": 308,
       "issues": []
     },
@@ -266,7 +266,7 @@
     {
       "type": "page",
       "path": "/services/construction-waste-removal/",
-      "title": "Construction Waste Removal Dubai | Debris &amp; Rubble",
+      "title": "Construction Waste Removal Dubai | Licensed C&amp;D Pickup",
       "status": 200,
       "issues": []
     },
@@ -287,7 +287,7 @@
     {
       "type": "page",
       "path": "/services/furniture-appliance-disposal/",
-      "title": "Furniture &amp; Appliance Disposal Dubai | Sofa, Bed, Fridge",
+      "title": "Furniture Disposal Dubai | Sofa, Bed &amp; Fridge Removal",
       "status": 200,
       "issues": []
     },
@@ -343,8 +343,8 @@
     {
       "type": "post",
       "path": "/cheap-junk-removal-dubai/",
-      "title": "Cheap Junk Removal Dubai | Clear, Affordable Pricing",
-      "status": 200,
+      "title": "(merged → /junk-removal-cost-dubai/)",
+      "status": 308,
       "issues": []
     },
     {
@@ -371,14 +371,14 @@
     {
       "type": "post",
       "path": "/appliance-removal-services-dubai/",
-      "title": "Appliance Removal Dubai | Fridge, Washer &amp; AC Disposal",
+      "title": "Appliance Removal Dubai | Fridge, Washer &amp; Oven Pickup",
       "status": 200,
       "issues": []
     },
     {
       "type": "post",
       "path": "/old-furniture-removal-dubai/",
-      "title": "Old Furniture Disposal Dubai | Easy Collection",
+      "title": "How to Dispose of Old Furniture in Dubai (2026 Guide)",
       "status": 200,
       "issues": []
     },
@@ -399,7 +399,7 @@
     {
       "type": "post",
       "path": "/garbage-pickup-dubai/",
-      "title": "Garbage Pickup Dubai | Bulky Waste Collection",
+      "title": "Garbage Collection Dubai | Municipal vs Private Pickup",
       "status": 200,
       "issues": []
     },
@@ -420,7 +420,7 @@
     {
       "type": "post",
       "path": "/commercial-junk-removal-dubai/",
-      "title": "(merged → /commercial-junk-removal/)",
+      "title": "(merged → /services/commercial-waste-management/)",
       "status": 308,
       "issues": []
     },
@@ -448,15 +448,15 @@
     {
       "type": "post",
       "path": "/professional-junk-removal/",
-      "title": "Professional Junk Removal Dubai | Licensed Waste Removal",
-      "status": 200,
+      "title": "(merged → /)",
+      "status": 308,
       "issues": []
     },
     {
       "type": "post",
       "path": "/commercial-junk-removal/",
-      "title": "Commercial Junk Removal Dubai | Offices, Retail &amp; Fit-Outs",
-      "status": 200,
+      "title": "(merged → /services/commercial-waste-management/)",
+      "status": 308,
       "issues": []
     }
   ]

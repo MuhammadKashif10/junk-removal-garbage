@@ -135,7 +135,7 @@ We provide transparent, all-inclusive pricing determined before work commences, 
 - **Building layout and stair access:** Ground-floor dormitories load significantly faster than four-storey walk-up accommodation blocks lacking freight elevators.
 - **Proximity to recycling transfer points:** Our strategic proximity to major recycling facilities in Al Quoz and Jebel Ali minimises transport transit time, keeping pricing competitive.
 
-Our pricing is confirmed in writing on WhatsApp or via email before work begins. For corporate offices attached to your industrial complex, refer to our [commercial junk removal in Dubai](/commercial-junk-removal/) guide.
+Our pricing is confirmed in writing on WhatsApp or via email before work begins. For corporate offices attached to your industrial complex, refer to our [commercial junk removal in Dubai](/services/commercial-waste-management/) guide.
 
 ## Environmental compliance and metal recycling in Dubai
 

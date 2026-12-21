@@ -44,7 +44,7 @@ Our specialised [commercial waste management in Dubai](/services/commercial-wast
 3. **Discreet on-site dismantling and protected transport:** Our uniformed crews arrive with cordless disassembly tools, heavy rolling cages, and lift wall padding. We work room-by-room, disassembling wall-hung headboards, wrapping sharp corners, and wheeling items quietly along service corridors to designated freight elevators.
 4. **Dock loading and certified UAE material recycling:** Furnishings are loaded directly into our heavy commercial transport fleet at your scheduled loading bay window and transported to Dubai Municipality-approved recycling facilities and material recovery plants.
 
-If your commercial hospitality project also encompasses adjacent dining outlets or conference suites, you can seamlessly combine your service with our [restaurant clearance in Dubai](/restaurant-clearance-dubai/) and our [commercial junk removal in Dubai](/commercial-junk-removal/).
+If your commercial hospitality project also encompasses adjacent dining outlets or conference suites, you can seamlessly combine your service with our [restaurant clearance in Dubai](/restaurant-clearance-dubai/) and our [commercial junk removal in Dubai](/services/commercial-waste-management/).
 
 ## What types of hotel furniture and FF&E assets do we clear?
 

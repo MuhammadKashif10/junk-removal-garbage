@@ -12,7 +12,10 @@ const ROOT = process.cwd();
 const ARTICLES = path.join(ROOT, 'content', 'articles');
 const MANUAL = path.join(ROOT, 'content', 'redirects.json');
 
-const clean = (s) => '/' + String(s).replace(/^\/+|\/+$/g, '') + '/';
+const clean = (s) => {
+  const inner = String(s).replace(/^\/+|\/+$/g, '');
+  return inner ? `/${inner}/` : '/';
+};
 const slugOf = (file, data) =>
   String(data.slug || file.replace(/\.md$/, ''))
     .toLowerCase()
@@ -75,6 +78,16 @@ export function redirectPlan({ includeDrafts = process.env.NODE_ENV === 'develop
     if (r.source === r.destination) throw new Error(`Redirect loop: ${r.source}`);
     if (seen.has(r.source)) throw new Error(`Duplicate redirect source: ${r.source}`);
     seen.add(r.source);
+  }
+  // Collapse chains (A -> B -> C becomes A -> C) so every legacy URL reaches its final page in one hop.
+  const target = new Map(redirects.map((r) => [r.source, r.destination]));
+  for (const r of [...redirects, ...scheduled]) {
+    const hops = new Set([r.source]);
+    while (target.has(r.destination)) {
+      if (hops.has(r.destination)) throw new Error(`Redirect loop via ${r.destination}`);
+      hops.add(r.destination);
+      r.destination = target.get(r.destination);
+    }
   }
   const removed = new Set(redirects.map((r) => r.source.replace(/^\/|\/$/g, '')));
   return { redirects, scheduled, replaced, removed };

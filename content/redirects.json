@@ -1,11 +1,16 @@
 [
-  { "from": "professional-junk-removal-service-dubai", "to": "/professional-junk-removal/" },
+  { "from": "professional-junk-removal-service-dubai", "to": "/" },
   { "from": "construction-waste-removal-dubai", "to": "/services/construction-waste-removal/" },
   { "from": "construction-removal-service-in-dubai-2026", "to": "/services/construction-waste-removal/" },
   { "from": "construction-waste-removal-dubai-best-price-fast-service", "to": "/services/construction-waste-removal/" },
-  { "from": "commercial-junk-removal-dubai", "to": "/commercial-junk-removal/" },
+  { "from": "commercial-junk-removal-dubai", "to": "/services/commercial-waste-management/" },
   { "from": "cleaning-services-dubai", "to": "/services/household-junk-removal/" },
   { "from": "furniture-removal-dubai", "to": "/services/furniture-appliance-disposal/" },
   { "from": "furniture-removal-dubai-2", "to": "/services/furniture-appliance-disposal/" },
-  { "from": "furniture-removal-services-dubai", "to": "/services/furniture-appliance-disposal/" }
+  { "from": "furniture-removal-services-dubai", "to": "/services/furniture-appliance-disposal/" },
+  { "from": "cheap-junk-removal-dubai", "to": "/junk-removal-cost-dubai/" },
+  { "from": "professional-junk-removal", "to": "/" },
+  { "from": "commercial-junk-removal", "to": "/services/commercial-waste-management/" },
+  { "from": "blogs", "to": "/blog/" },
+  { "from": "tag/old-furniture-removal", "to": "/old-furniture-removal-dubai/" }
 ]

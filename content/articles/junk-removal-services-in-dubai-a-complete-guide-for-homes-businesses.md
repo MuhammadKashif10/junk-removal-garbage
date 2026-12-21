@@ -112,7 +112,7 @@ Food waste and daily household rubbish bags also belong in your building's norma
 - **Where does the waste go?** Dumping is illegal and can be fined under Dubai's waste rules. Ask about recycling and disposal.
 - **Can they work around your building's rules**, like lift bookings, loading bays and access times?
 
-For more on what a professional crew should do on the day, see [what to expect from professional junk removal in Dubai](/professional-junk-removal/). If you're only getting rid of furniture, our guide to [sofa disposal in Dubai](/sofa-disposal-dubai/) covers that job in detail.
+For more on what a professional crew should do on the day, see [our household junk removal service](/services/household-junk-removal/). If you're only getting rid of furniture, our guide to [sofa disposal in Dubai](/sofa-disposal-dubai/) covers that job in detail.
 
 ## Why choose Shanan Junk Removal?
 

@@ -27,10 +27,13 @@
       { "q": "Which businesses do you work with?", "a": "Offices, shops, restaurants, warehouses and other commercial premises across Dubai, from single-room clear-outs to full office moves." },
       { "q": "Can you work outside business hours?", "a": "Tell us the timing that suits your operations and building rules, and we'll plan the collection around it so your team and customers aren't disrupted." },
       { "q": "Do you remove office furniture and IT equipment?", "a": "Yes — desks, chairs, cabinets, partitions and electronics. Electronics are taken for responsible disposal and recycling where possible." },
-      { "q": "How do we get a price for a commercial clearance?", "a": "Send photos, a short video or a list of items with access details. We'll confirm a clear price before any work starts." }
+      { "q": "How do we get a price for a commercial clearance?", "a": "Send photos, a short video or a list of items with access details. We'll confirm a clear price before any work starts." },
+      { "q": "How should we prepare for a landlord handover inspection?", "a": "Agree with your landlord or facility manager which fixtures are yours and which belong to the base build. We clear loose furniture, demountable partitions, branding displays, old IT equipment and basement storage, and protect lift and corridor surfaces on the way out. Check ceiling voids and store rooms too, because inspectors often flag forgotten items there." },
+      { "q": "Can you help with building management requirements for access?", "a": "Many managed towers ask for contractor details, vehicle information and a work notification before they open the loading bay. Tell us what your building management needs and we'll send our trade licence and crew details so the access approval is ready before collection day." }
     ]
   },
   "/services/furniture-appliance-disposal/": {
+    "guides": ["appliance-removal-services-dubai", "bed-and-mattress-removal-dubai", "old-furniture-removal-dubai"],
     "pricing": ["Number and size of items (a single sofa or a full set)", "Whether items need dismantling to fit through doors and lifts", "Floor and lift access", "Collection timing"],
     "notTaken": ["Appliances still containing food or liquids — please empty and defrost first", "Gas cylinders", "Hazardous materials and chemicals"],
     "faq": [

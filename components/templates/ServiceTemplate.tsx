@@ -3,7 +3,7 @@ import { Icon } from '@/components/Icon';
 import { ListSection, PostGrid, SplitIntro, blocksOf, sectionHas } from '@/components/sections';
 import { Faq, JsonLd, PageHeader, ProcessSteps, QuoteSection, SectionHead } from '@/components/ui';
 import { services } from '@/lib/catalog';
-import { defaultFaq, guidesFor, serviceContentFor, site, telHref, type Page } from '@/lib/content';
+import { defaultFaq, getPosts, guidesFor, serviceContentFor, site, telHref, type Page } from '@/lib/content';
 import { breadcrumbLd, faqLd, graph, serviceLd } from '@/lib/seo';
 
 export function ServiceTemplate({ page, description }: { page: Page; description: string }) {
@@ -18,7 +18,10 @@ export function ServiceTemplate({ page, description }: { page: Page; description
   const others = services.filter((s) => s.path !== page.path);
   const extra = serviceContentFor(page.path);
   const faq = extra?.faq?.length ? extra.faq : defaultFaq;
-  const guides = guidesFor({ service: page.path });
+  // Pinned guides (service-content.json `guides`) first, then the best automatic matches.
+  const posts = getPosts();
+  const pinned = (extra?.guides ?? []).map((slug) => posts.find((p) => p.path === `/${slug}/`)).filter((p): p is (typeof posts)[number] => !!p);
+  const guides = [...pinned, ...guidesFor({ service: page.path }, 3 + pinned.length).filter((p) => !pinned.some((x) => x.path === p.path))].slice(0, pinned.length ? 6 : 3);
   let n = 1;
   const idx = () => String(n++).padStart(2, '0');
 

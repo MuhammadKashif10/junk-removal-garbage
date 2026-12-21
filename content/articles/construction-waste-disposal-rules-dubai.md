@@ -1,7 +1,7 @@
 ---
 title: "Construction Waste Disposal Rules in Dubai: What Homeowners and Contractors Need to Know"
-seoTitle: "Construction Waste Disposal Rules Dubai | 2026 Guide"
-description: "Construction waste disposal rules in Dubai explained: on-site sorting, licensed haulers, records and fines, plus what they mean for your renovation."
+seoTitle: "Construction Waste Rules Dubai 2026 | What You Must Do"
+description: "Dubai's construction waste rules in plain English: on-site sorting, licensed haulers, disposal records and fines, and what they mean for your renovation."
 date: 2026-10-10
 topic: construction-waste
 primaryKeyword: "construction waste disposal rules dubai"

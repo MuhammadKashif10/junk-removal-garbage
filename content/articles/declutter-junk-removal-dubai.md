@@ -36,7 +36,7 @@ New year, same overflowing storeroom. If you've promised yourself a clearer home
 
 It's a pickup for everything you've decided you no longer need, collected in one go and disposed of responsibly. You make the decisions; we do the lifting, loading and recycling.
 
-Unlike a full [house clearance](/house-cleanout-dubai-complete-home-clearing-service/), a declutter job leaves your home lived-in. You keep the furniture you use and lose the broken chair in the corner, the boxes from three moves ago and the treadmill that became a clothes rail. It suits anyone starting the new year with a clear-out, making space for a new arrival, or tidying up before guests come for the winter.
+Unlike a full [house clearance](/house-cleanout-dubai-complete-home-clearing-service/), a declutter job leaves your home lived-in. You keep the furniture you use and lose the broken chair in the corner, the boxes from three moves ago and the treadmill that became a clothes rail. It suits anyone starting the new year with a clear-out, making space for a new arrival, or tidying up before guests come for the winter. If the festive season has also left you with a tree to get rid of, our guide to [Christmas tree disposal in Dubai](/christmas-tree-disposal-dubai/) covers real and artificial trees.
 
 ## How should you declutter a Dubai home before the pickup?
 

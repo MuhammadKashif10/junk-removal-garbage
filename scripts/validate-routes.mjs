@@ -80,17 +80,17 @@ await expect('/this-page-does-not-exist/', 404);
 await expect('/services/not-a-service/', 404);
 await expect('/blog/page/99/', 404);
 await expect('/blog/page/2/', 200);
-await expect('/blogs/page/2/', 200); // legacy archive pagination; page count shrinks as legacy posts merge
-await expect('/blogs/page/99/', 404);
+await expect('/blogs/page/2/', 308, '/blog/page/2/'); // legacy /blogs/ listing merged into /blog/
+await expect('/blogs/page/1/', 308, '/blog/');
 await expect('/about-us', 308, '/about-us/');
 await expect('/contact-us/', 308, '/contact/');
-await expect('/dubai-waste-collection-services-reliable-solutions-for-homes-businesses/', 308, '/dubai-waste-collection-services/');
+await expect('/dubai-waste-collection-services-reliable-solutions-for-homes-businesses/', 308, '/garbage-pickup-dubai/'); // chain collapsed to one hop
 await expect('/?p=6757', 308, '/commercial-junk-removal/');
 await expect('/sitemap.xml', 200);
 await expect('/robots.txt', 200);
 await expect('/feed/', 200);
-await expect('/category/junk-removal-in-dubai/', 200);
-await expect('/wp-content/uploads/2025/12/logo-1.png', 200);
+await expect('/category/junk-removal-in-dubai/', 308, '/blog/'); // legacy category archive
+await expect('/furniture-removal-dubai-fast-professional-old-furniture-removal-services/', 308, '/services/furniture-appliance-disposal/'); // one hop, no chainawait expect('/wp-content/uploads/2025/12/logo-1.png', 200);
 
 const sitemap = await (await fetch(BASE + '/sitemap.xml')).text();
 const missingFromSitemap = urls.filter((u) => !merged.has(u.path) && u.path !== '/blogs/' && !sitemap.includes(`<loc>${SITE}${u.path}</loc>`)).map((u) => u.path);

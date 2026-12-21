@@ -53,6 +53,7 @@ Private villa gardens across Dubai feature a distinctive mix of desert flora, ha
 - **Felled ornamental trees and storm debris:** Whole fallen trees, snapped branches following winter shamal windstorms, and uprooted garden specimens.
 - **Bamboo screening and dead saplings:** Weathered bamboo privacy screens, dried-out cypress saplings, and overgrown reed canes.
 - **Landscaping overhaul debris:** Mixed cuttings, hedge trimmings, loose bark, dried roots, and bagged organic garden clippings.
+- **Real Christmas trees after the holidays:** Cut fir and pine trees, with stands and lights removed. See our guide to [Christmas tree disposal in Dubai](/christmas-tree-disposal-dubai/).
 
 ### Seasonal pruning peaks and Dubai palm care
 

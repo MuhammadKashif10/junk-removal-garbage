@@ -108,7 +108,7 @@ export type AreaContent = {
   imagePrompt?: string;
 };
 type AreaListItem = { slug: string; name: string; region: string; map: string; nearby: string[] };
-const areaList = areaListData as unknown as { regions: { id: string; name: string }[]; legacyRegions: Record<string, string>; areas: AreaListItem[] };
+const areaList = areaListData as unknown as { regions: { id: string; name: string }[]; legacyRegions: Record<string, string>; legacyNearby?: Record<string, string[]>; areas: AreaListItem[] };
 const areaContent = areaPagesData as unknown as Record<string, AreaContent>;
 export const areaRegions = areaList.regions;
 const trimSlashes = (p: string) => p.replace(/^\/+|\/+$/g, '');
@@ -252,7 +252,7 @@ export const areaRegionOf = (p: Page) => areaList.legacyRegions[p.path] ?? areaL
 export const areaContentFor = (p: Page) => areaContent[p.slug];
 /** Neighbouring area pages: explicit list for new areas, same-region pages otherwise. */
 export function nearbyAreas(p: Page, n = 6): Page[] {
-  const listed = areaList.areas.find((a) => `/${a.slug}/` === p.path)?.nearby ?? [];
+  const listed = areaList.areas.find((a) => `/${a.slug}/` === p.path)?.nearby ?? areaList.legacyNearby?.[p.path] ?? [];
   const explicit = listed.map((x) => getPageByPath(x.startsWith('/') ? x : `/${x}/`)).filter((x): x is Page => !!x);
   const region = areaRegionOf(p);
   const sameRegion = areaPages.filter((a) => a.id !== p.id && areaRegionOf(a) === region && !explicit.includes(a));
@@ -357,7 +357,8 @@ import localContentData from '@/content/local-content.json';
 import serviceContentData from '@/content/service-content.json';
 
 export type LocalContent = { heading: string; paragraphs: string[]; tips: string[]; jobs: string[]; nearby: string[]; faq: FaqItem[] };
-export type ServiceContent = { pricing: string[]; notTaken: string[]; faq: FaqItem[] };
+/** `guides`: article slugs pinned first in the service page's Guides section (main article for each sub-topic). */
+export type ServiceContent = { pricing: string[]; notTaken: string[]; faq: FaqItem[]; guides?: string[] };
 
 export const localContentFor = (path: string): LocalContent | undefined => {
   const legacy = (localContentData as unknown as Record<string, LocalContent>)[path];

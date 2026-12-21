@@ -67,6 +67,14 @@ Mattresses are one of the bulkiest items in any home, and they bring a few speci
 
 > **Tip:** Strip all bedding the day before and, if you have one, slip the mattress into a mattress bag or plastic cover. It keeps corridors and lifts clean on the way out.
 
+## What if the mattress has bed bugs or water damage?
+
+**Tell us before the collection, so the mattress can be wrapped and carried out without spreading anything through the building.** A mattress with bed bugs, mould or water damage shouldn't be dragged uncovered through corridors and lifts, and it shouldn't be left in a bin room where neighbours might take it.
+
+- **Bed bugs:** seal the mattress and bed frame in heavy plastic before collection day, and mention it when you send photos. Our guide to [bed bug furniture disposal in Dubai](/bed-bug-furniture-disposal-dubai/) explains how to wrap infested beds and sofas.
+- **Water or mould damage:** wet mattresses are much heavier than dry ones, so say so in advance. See [water-damaged furniture removal](/water-damaged-furniture-removal-dubai/) if other furniture was affected too.
+- **Hotel and short-let turnovers:** if you're replacing several mattresses at once, tell us the number and the floors so the right crew size comes.
+
 ## Signs it's time to replace your mattress
 
 Not sure whether the old mattress really needs to go? These are the usual signs:

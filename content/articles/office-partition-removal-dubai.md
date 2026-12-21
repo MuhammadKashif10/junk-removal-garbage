@@ -103,6 +103,8 @@ We price commercial partition de-fits with clear transparency based on project s
 
 Commercial landlords in Dubai hold substantial security deposits—frequently equivalent to three to six months of annual rent. Under standard commercial tenancy agreements, failing to complete partition removal before the official lease termination date results in landlords appointing their own emergency de-fit contractors at exorbitant penalty rates, deducted directly from your security deposit. Engaging our professional clearance crew guarantees that all tenant partitions are completely removed, structural slab anchors are made safe, and the space is vacuumed clean and inspection-ready well ahead of your handover deadline.
 
+If the partitions are only part of the job and the whole floor has to be emptied, see our guide to [office clearance in Dubai](/office-cleanout-dubai-complete-commercial-clearing-service/), which covers furniture, IT equipment and storage in one handover.
+
 ## Core commercial business districts we serve
 
 Our dedicated commercial removal teams serve commercial office towers, free zones, and corporate business parks throughout Dubai, including:

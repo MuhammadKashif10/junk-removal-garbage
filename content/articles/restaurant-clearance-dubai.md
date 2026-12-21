@@ -105,7 +105,7 @@ Business owners occasionally inquire whether municipal waste collection services
 | **Overnight & mall loading** | Unavailable; operates only during standard morning hours | Overnight night-shift clearance tailored to mall rules |
 | **Service speed** | Multi-day scheduling queue | Same-day or scheduled time slots across Dubai |
 
-For wider commercial property needs, review our [commercial junk removal guide](/commercial-junk-removal/) to understand how large business assets and retail inventories are handled across the emirate.
+For wider commercial property needs, review our [commercial junk removal guide](/services/commercial-waste-management/) to understand how large business assets and retail inventories are handled across the emirate.
 
 ## Key Dubai commercial dining districts we serve
 

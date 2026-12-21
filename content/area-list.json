@@ -10,6 +10,7 @@
     { "id": "east", "name": "Mirdif, Al Qusais & East Dubai" },
     { "id": "south", "name": "Jebel Ali, Dubai South & Industrial Areas" }
   ],
+  "legacyNearby": { "/al-barsha/": ["junk-removal-emirates-hills", "junk-removal-damac-hills", "junk-removal-barsha-heights", "al-quoz"] },
   "legacyRegions": {
     "/dubai-marina/": "new-dubai",
     "/jumeirah-village-circle/": "dubailand",

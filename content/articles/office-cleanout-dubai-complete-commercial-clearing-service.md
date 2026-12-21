@@ -100,6 +100,17 @@ For a shop or showroom, make a separate inventory of display units and fixtures.
 
 An office clear-out usually needs a crew to carry items from the premises, coordinate with building management, and work to a business handover date. Those are the details to include when you contact a private service.
 
+## Which office jobs have their own guide?
+
+**An office clearance often combines several smaller jobs.** If yours is mainly one of these, the dedicated guide goes into more detail:
+
+- [Office furniture removal](/office-furniture-removal-dubai/): desks, chairs, workstations, cabinets and meeting tables.
+- [Office partition removal](/office-partition-removal-dubai/): glass, gypsum and demountable partitions before a handover.
+- [Office relocation junk removal](/office-relocation-junk-removal-dubai/): clearing what a business isn't taking to the new office.
+- [Company liquidation office clearance](/company-liquidation-office-clearance-dubai/): emptying the premises when a business closes.
+
+For regular or larger commercial collections, see our [commercial waste management service](/services/commercial-waste-management/).
+
 ## Why arrange the clearance with Shanan Junk Removal?
 
 **We handle residential and commercial junk removal across Dubai, with licensed, insured crews and clear pricing before work starts.** We carry agreed loose items from the property and handle them responsibly, recycling materials whenever possible. We can discuss same-day or next-day collection when availability and building access permit it.

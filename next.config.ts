@@ -12,7 +12,12 @@ async function redirects() {
     { source: '/office-clearance-dubai/', destination: '/services/commercial-waste-management/', permanent: true },
     // WordPress pagination page 1 aliases.
     { source: '/blog/page/1/', destination: '/blog/', permanent: true },
-    { source: '/blogs/page/1/', destination: '/blogs/', permanent: true },
+    // Legacy /blogs/ listing duplicated /blog/ (/blogs/ itself is in content/redirects.json).
+    { source: '/blogs/page/1/', destination: '/blog/', permanent: true },
+    { source: '/blogs/page/:n/', destination: '/blog/page/:n/', permanent: true },
+    // Legacy WordPress category archives (GSC: /category/junk-removal-in-dubai/ crawled, not indexed).
+    { source: '/category/:slug/', destination: '/blog/', permanent: true },
+    { source: '/category/:slug/page/:n/', destination: '/blog/', permanent: true },
     // WordPress RSS aliases.
     { source: '/rss/', destination: '/feed/', permanent: true },
     { source: '/blog/feed/', destination: '/feed/', permanent: true },
@@ -21,6 +26,16 @@ async function redirects() {
   ];
   // Content consolidation: merged legacy posts (content/redirects.json + article "redirectFrom").
   list.push(...redirectPlan().redirects.map((r) => ({ ...r, permanent: true })));
+  // Collapse chains (A -> B -> C becomes A -> C) so every old URL reaches its final page in one hop,
+  // e.g. a WordPress old slug pointing at a post that was later merged into a service page.
+  const next = new Map(list.map((r) => [r.source, r.destination]));
+  for (const r of list) {
+    const seen = new Set([r.source]);
+    while (next.has(r.destination) && !seen.has(r.destination)) {
+      seen.add(r.destination);
+      r.destination = next.get(r.destination)!;
+    }
+  }
   // Plain permalinks (?p=ID / ?page_id=ID) are handled in proxy.ts.
   return list;
 }

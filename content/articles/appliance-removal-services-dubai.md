@@ -1,7 +1,7 @@
 ---
 title: "Appliance Disposal in Dubai: Fridges, Washing Machines, Ovens & Old ACs"
-seoTitle: "Appliance Removal Dubai | Fridge, Washer & AC Disposal"
-description: "Appliance removal in Dubai for fridges, freezers, washing machines, ovens and old AC units. We carry them out and take them away. Same-day collection available."
+seoTitle: "Appliance Removal Dubai | Fridge, Washer & Oven Pickup"
+description: "Appliance removal in Dubai: fridges, freezers, washing machines, ovens and AC units carried out and recycled where possible. Same-day pickup. WhatsApp a photo."
 date: 2026-10-09
 topic: furniture-appliances
 primaryKeyword: "appliance removal dubai"

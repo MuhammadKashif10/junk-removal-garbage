@@ -118,7 +118,7 @@ Our heavy collection vehicles and commercial removal crews operate throughout al
 - **Ras Al Khor & Al Aweer:** Rapid clearing for fruit and vegetable markets, auto spare parts hubs, and building material distribution centres.
 - **Dubai South & DWC:** Scheduled collection for aerospace, logistics, and freight operations around Al Maktoum International Airport.
 
-We also serve commercial retail spaces, supermarkets, and shopping malls throughout [commercial waste management in Dubai](/services/commercial-waste-management/) and general [commercial junk removal](/commercial-junk-removal/).
+We also serve commercial retail spaces, supermarkets, and shopping malls throughout [commercial waste management in Dubai](/services/commercial-waste-management/) and general commercial junk removal.
 
 ## Why choose Shanan Junk Removal for pallet disposal?
 

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { absoluteUrl, categoriesInUse, categoryData, getPosts, pages, paginate } from '@/lib/content';
+import { absoluteUrl, getPosts, pages, paginate } from '@/lib/content';
 import { TOPICS } from '@/lib/topics';
 
 // ISR: re-generated daily (+ /api/revalidate cron at Dubai midnight) so scheduled posts appear once live (lib/publish.ts).
@@ -26,9 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       images: p.featuredImage ? [absoluteUrl(p.featuredImage.src)] : undefined,
     });
-  }
-  for (const c of categoriesInUse()) {
-    entries.push({ url: absoluteUrl(`/category/${c.slug}/`), lastModified: categoryData(c.slug)!.list[0]?.modified, priority: 0.4 });
   }
   for (const t of TOPICS) {
     const list = posts.filter((p) => p.topic === t.slug);
