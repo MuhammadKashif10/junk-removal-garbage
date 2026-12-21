@@ -31,6 +31,12 @@ Read these in full before writing:
 - If fewer than N `todo` rows exist, first add new rows. Use keyword-roadmap.md (P2, then P3) and, if available, Search Console queries with impressions, applying the one-keyword-per-URL rule. Never add a row whose keyword is already owned by another URL.
 - **Quality guard (content-rules.md §2b):** never invent filler topics or near-duplicate pages just to reach N. That includes item/area name swaps and keywords already owned by another URL. If there aren't N genuinely distinct, valuable topics, write fewer and tell the user why. Once the planned queue is finished, recommend 2–4 articles a week driven by Search Console data.
 - Tell the user which rows you're writing before you start.
+- **`refresh` rows** (the 30-day plan in the queue): don't write a new article. Open the existing `content/articles/<slug>.md` and apply exactly the changes listed for that row number in the queue's **30-day plan** section:
+  - add the listed links in from the named articles: a natural sentence in their body text, not the FAQ (FAQ answers don't render links)
+  - set `updated:` to today, and keep `date`, the slug and the images
+  - where a claim can't be sourced or the owner hasn't confirmed it, cut it rather than rewording it
+  - don't pad the article with new filler sections
+  - refresh rows skip step 2b (images) and the new-article word count target. Report what changed instead of a word count.
 
 ## 2b. Process the article images first
 The owner generates images in Antigravity from the prompts made by `/article-image-prompts` and saves them in the workspace inbox `../article-images/` (outside the repo).
@@ -108,10 +114,10 @@ From `website/`:
 
 ## 5. Record and commit
 - Update `docs/content-strategy/article-queue.md`:
-  - set each row's status to `written` (or `review`)
+  - set each row's status to `written` (or `review`). Refreshed rows also become `written`.
   - add a log line: date, rows written, anything the owner must check
 - New images in `public/images/blog/` are part of the commit (`git add -A`).
-- Commit locally from `website/` with a message like `Add articles: <slug1>, <slug2>, <slug3>`, ending with the attribution trailer configured for this session.
+- Commit locally from `website/` with a message like `Add articles: <slug1>, <slug2>, <slug3>` (or `Add article <slug>; refresh <slug2>, <slug3>` on a mixed day), ending with the attribution trailer configured for this session.
 - **Do not push.** Pushing deploys to the live site, so wait until the user says "push".
 
 ## 6. Report to the user (short)

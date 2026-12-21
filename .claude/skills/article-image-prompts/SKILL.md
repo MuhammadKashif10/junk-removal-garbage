@@ -14,6 +14,7 @@ Paths are relative to the workspace root (`Junk removal garbage/`):
 
 ## 1. Pick the articles
 - Read the queue and take the first **N** rows with status `todo` (default 3). These are exactly the rows `/write-articles` will write next.
+- **Only `new` and `replace` rows need images.** `refresh` rows keep their current images, so skip them. On a 30-day-plan day with one new article and two refreshes, write prompts for the one new article only. If all N rows are refreshes, say no images are needed and stop.
 - If `article-images/` already has a `*-prompts.txt` covering those slugs, don't duplicate it. Tell the user it's waiting for images.
 - For each row, note the slug, title idea, primary keyword, topic, service and areas. Skim the row's service page and any legacy post it replaces, so the image matches what the article will say.
 
