@@ -95,6 +95,8 @@ We calculate pricing fairly and transparently based on the tangible parameters o
 - **Loading dock accessibility:** Direct ground-level access in a private villa allows faster turnaround compared to high-rise towers requiring extended walks from the basement loading bay through security checkpoints to cargo lifts.
 - **Urgency and timing:** Standard scheduled collections are priced very economically, while rapid same-day emergency turnarounds can be arranged when fit-out deadlines demand immediate clearance.
 
+On longer projects, some contractors hire a skip for rubble and book a crew for furniture and leftovers. Our guide to [skip hire vs junk removal in Dubai](/skip-hire-vs-junk-removal-dubai/) explains when each option fits.
+
 > **Tip:** Do not overfill rubble sacks with heavy ceramic tiles or concrete chunks. Keeping individual sacks under 25 kg prevents bags from bursting during transport and protects apartment corridor flooring from accidental dropped debris.
 
 ## Dubai Municipality regulations vs licensed private debris removal

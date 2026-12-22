@@ -156,7 +156,7 @@ What changes the comparison:
 - **What goes in it.** Skips are generally meant for one waste type, such as rubble or general waste. Mixed loads of furniture, appliances and renovation debris are easier to handle with a crew that sorts as it loads.
 - **How long you need it.** A skip suits a renovation that produces waste over several days. A one-off clear-out is usually finished in a single visit.
 
-For a villa renovation producing rubble over a week, a skip can make sense. For furniture, appliances and clutter from an apartment, a carry-out collection is usually simpler. If you're unsure, send us a photo and we'll tell you which option fits.
+For a villa renovation producing rubble over a week, a skip can make sense. For furniture, appliances and clutter from an apartment, a carry-out collection is usually simpler. If you're unsure, send us a photo and we'll tell you which option fits. Our guide to [skip hire vs junk removal in Dubai](/skip-hire-vs-junk-removal-dubai/) covers permission, waste types and when each one makes sense in more detail.
 
 ## How can you make junk removal cheaper without cutting corners?
 
