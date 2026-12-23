@@ -44,7 +44,7 @@ Our specialised [furniture and appliance disposal in Dubai](/services/furniture-
 3. **Careful inside extraction and team lifting:** Our crew arrives with heavy-duty lifting straps, protective blankets, and non-marking rubber dollies. We safely carry the tub through narrow bathroom doorways and communal corridors without touching painted doorframes or skirting boards.
 4. **Service lift haulage and licensed recycling:** We lower the fixtures via the building's designated freight elevator and transport them directly to Dubai Municipality-approved metal smelters and material recycling depots.
 
-If your renovation involves stripping out other bathroom storage or adjacent spaces, you can easily combine your collection with our [kitchen cabinet disposal in Dubai](/kitchen-cabinet-disposal-dubai/) and our [renovation waste removal in Dubai](/renovation-waste-removal-dubai/).
+If your renovation involves stripping out other bathroom storage or adjacent spaces, you can easily combine your collection with our [kitchen cabinet disposal in Dubai](/kitchen-cabinet-disposal-dubai/) and our [renovation waste removal in Dubai](/renovation-waste-removal-dubai/). Got a large fish tank to clear as well? Our [aquarium removal guide](/aquarium-removal-dubai/) explains how to prepare it.
 
 ## What types of bathtubs and bathroom fixtures do we collect?
 

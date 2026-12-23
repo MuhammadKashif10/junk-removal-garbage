@@ -44,7 +44,7 @@ Our experienced [furniture and appliance disposal in Dubai](/services/furniture-
 3. **Controlled on-site deconstruction and pathway protection:** Our crew arrives equipped with heavy-duty reciprocating saws, foam cutters, and non-marking rubber dollies. We remove the external access panels, strip out the heavy electric pumps and heaters, and carefully section the acrylic shell into lightweight quarters using heavy drop cloths to catch debris.
 4. **Transport to licensed Dubai material recovery yards:** Sectioned fiberglass shells, polyurethane insulation, electrical motors, and metal framing are loaded into our transport trucks and delivered directly to licensed material recovery facilities in Al Quoz.
 
-If you are renovating your entire outdoor entertainment area alongside your spa disposal, you can effortlessly combine your booking with our [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/), [BBQ grill removal in Dubai](/bbq-grill-removal-dubai/), or [bathtub disposal in Dubai](/bathtub-disposal-dubai/).
+If you are renovating your entire outdoor entertainment area alongside your spa disposal, you can effortlessly combine your booking with our [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/), [BBQ grill removal in Dubai](/bbq-grill-removal-dubai/), or [bathtub disposal in Dubai](/bathtub-disposal-dubai/). Large indoor tanks are covered in our [aquarium removal guide](/aquarium-removal-dubai/).
 
 ## What types of outdoor hot tubs and spa baths do we remove?
 
