@@ -44,7 +44,7 @@ Our specialised [commercial waste management in Dubai](/services/commercial-wast
 3. **Systematic top-down disassembly and stud grinding:** Uniformed technicians arrive with cordless high-torque impact wrenches, structural support jacks, and safety gear. We unclip safety locking pins, unbolt load beams row by row, lower heavy uprights under tension control, and cut concrete anchor bolts flush with the warehouse slab.
 4. **Dock loading and certified metal recycling:** All dismantled structural beams, upright frames, and steel shelves are neatly banded, loaded onto heavy transport vehicles, and hauled to licensed Dubai Municipality-approved metal smelters in industrial recovery zones.
 
-If your facility handover also includes redundant shipping pallets, wooden crates, or abandoned office furniture, you can combine your racking de-fit with our [pallet removal in Dubai](/pallet-removal-dubai/) and our [warehouse clearance in Dubai](/warehouse-waste-removal-dubai/).
+If your facility handover also includes redundant shipping pallets, wooden crates, or abandoned office furniture, you can combine your racking de-fit with our [pallet removal in Dubai](/pallet-removal-dubai/) and our [warehouse clearance in Dubai](/warehouse-waste-removal-dubai/). If a raised storage platform is coming down as well, see our guide to [mezzanine floor removal in Dubai](/mezzanine-floor-removal-dubai/).
 
 ## What types of warehouse racking and shelving do we dismantle?
 
