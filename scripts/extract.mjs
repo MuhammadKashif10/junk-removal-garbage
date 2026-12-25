@@ -112,8 +112,22 @@ for (const it of items.filter((i) => i['wp:post_type'] === 'attachment')) {
   };
   attachments.set(rec.id, rec);
 }
+// Photos replaced at the client's request (Dec 2026): file name fragment -> image already in public/.
+const IMAGE_REPLACEMENTS = [
+  {
+    match: /ruins-russian-s-war-ukraine/,
+    image: {
+      src: '/images/blog/construction-waste-disposal-rules-dubai.webp',
+      alt: 'Crew loading pallets, boards and sacks into a pickup during construction waste removal in Dubai',
+      width: 1600,
+      height: 1000,
+    },
+  },
+];
 const imageRef = (url, alt = '', id) => {
   if (!url) return null;
+  const swap = IMAGE_REPLACEMENTS.find((r) => r.match.test(url));
+  if (swap) return { ...swap.image };
   const att = id ? attachments.get(String(id)) : [...attachments.values()].find((a) => a.url === url);
   const rec = {
     src: localPath(url),
