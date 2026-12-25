@@ -6,8 +6,8 @@ date: 2026-11-07
 topic: construction-waste
 primaryKeyword: "drywall disposal dubai"
 tags: ["drywall disposal dubai", "gypsum board removal dubai", "partition wall disposal", "renovation debris clearance"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Demolition drywall and gypsum partition debris representing drywall disposal Dubai"
+image: /images/blog/carpet-disposal-dubai.webp
+imageAlt: "Crew clearing a bare high-rise apartment mid-renovation, a typical setting for drywall disposal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/al-quoz/, /downtown-dubai/, /junk-removal-business-bay/, /al-barsha/]
 draft: false

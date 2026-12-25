@@ -6,8 +6,8 @@ date: 2026-11-06
 topic: construction-waste
 primaryKeyword: "tile disposal dubai"
 tags: ["tile disposal dubai", "ceramic tile removal dubai", "renovation rubble disposal", "marble scrap collection dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Sacks of masonry and renovation debris representing tile disposal Dubai"
+image: /images/blog/carpet-disposal-dubai-2.webp
+imageAlt: "Worker lifting old floor covering with a scraper beside a stack of removed tiles, similar to the work before tile disposal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/al-quoz/, /downtown-dubai/, /dubai-marina/, /al-barsha/]
 draft: false

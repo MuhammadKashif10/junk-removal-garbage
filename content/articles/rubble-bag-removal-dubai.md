@@ -6,8 +6,8 @@ date: 2026-11-28
 topic: construction-waste
 primaryKeyword: "rubble bag removal dubai"
 tags: ["rubble bag removal dubai", "debris bag collection dubai", "renovation waste removal dubai", "construction waste removal dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Rubble bag removal in Dubai for filled construction and renovation debris sacks"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Crew loading white sacks, pallets and boards into a pickup, the type of load collected with rubble bag removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/dubai-marina/, /jumeirah-village-circle/, /arabian-ranches/, /al-quoz/]
 summary:

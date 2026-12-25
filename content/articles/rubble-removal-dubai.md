@@ -6,8 +6,8 @@ date: 2026-11-09
 topic: construction-waste
 primaryKeyword: "rubble removal dubai"
 tags: ["rubble removal dubai", "concrete debris disposal", "masonry waste clearance", "construction rubble collection"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Stacked masonry concrete blocks and broken stone representing rubble removal Dubai"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Crew loading sacks and site waste into a pickup outside a warehouse during rubble removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/al-quoz/, /downtown-dubai/, /dubai-marina/, /al-barsha/]
 draft: false

@@ -6,8 +6,8 @@ date: 2026-10-26
 topic: construction-waste
 primaryKeyword: "renovation waste removal dubai"
 tags: ["renovation waste removal dubai", "construction waste removal dubai", "debris removal dubai", "renovation cleanup dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Renovation waste removal in Dubai showing bagged rubble and construction debris loading"
+image: /images/blog/carpet-disposal-dubai.webp
+imageAlt: "Two crew members carrying a rolled carpet out of a bare apartment with exposed concrete floors during renovation waste removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/al-quoz/, /downtown-dubai/, /dubai-marina/]
 draft: false

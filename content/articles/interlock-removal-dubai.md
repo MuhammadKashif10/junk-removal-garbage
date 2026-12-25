@@ -6,8 +6,8 @@ date: 2026-11-12
 topic: construction-waste
 primaryKeyword: "interlock removal dubai"
 tags: ["interlock removal dubai", "paver disposal dubai", "concrete paver uplift dubai", "garden paver removal dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Concrete interlock pavers stacked neatly on site during interlock removal Dubai villa restoration"
+image: /images/blog/gym-equipment-removal-dubai.webp
+imageAlt: "Crew loading filled sacks into a pickup outside a Dubai villa, the type of collection used for interlock removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/arabian-ranches/, /the-meadows-springs/, /junk-removal-damac-hills/, /junk-removal-dubai-hills-estate/]
 draft: false

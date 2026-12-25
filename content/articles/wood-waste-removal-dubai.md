@@ -7,8 +7,8 @@ updated: 2026-12-25
 topic: construction-waste
 primaryKeyword: "wood waste removal dubai"
 tags: ["wood waste removal dubai", "timber disposal dubai", "plywood waste removal dubai", "carpentry scrap disposal dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Construction and carpentry site debris representing wood waste removal Dubai with sorted timber and plywood scrap"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Two crew members loading wooden pallets and flat boards into a pickup during wood waste removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/al-quoz/, /downtown-dubai/, /junk-removal-dubai-investments-park/, /al-barsha/]
 draft: false

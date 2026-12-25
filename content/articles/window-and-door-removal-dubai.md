@@ -6,8 +6,8 @@ date: 2026-11-27
 topic: construction-waste
 primaryKeyword: "window and door removal dubai"
 tags: ["window and door removal dubai", "sliding door disposal dubai", "renovation waste removal dubai", "construction waste removal dubai"]
-image: /wp-content/uploads/2025/12/ruins-russian-s-war-ukraine-scaled.webp
-imageAlt: "Window and door removal in Dubai during a villa and apartment renovation strip-out"
+image: /images/blog/junk-removal-services-in-dubai-a-complete-guide-for-homes-businesses-2.webp
+imageAlt: "Two crew members loading a tall wooden wardrobe into a pickup outside a Dubai villa, handled like the frames in window and door removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/dubai-marina/, /arabian-ranches/, /the-meadows-springs/, /al-quoz/]
 summary:
