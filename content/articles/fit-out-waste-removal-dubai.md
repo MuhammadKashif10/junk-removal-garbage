@@ -92,7 +92,7 @@ At Shanan Junk Removal, sustainable resource recovery is integrated into our com
 - **Timber and wood diversion:** Clean MDF offcuts, plywood, and pallets are chipped into industrial biomass fuel or wood composite manufacturing inputs.
 - **Ceiling tile reclamation:** Clean mineral-fibre acoustic tiles are segregated and delivered to material reclamation processors, preventing massive landfill accumulation.
 
-To clear wider commercial assets alongside your fit-out demolition, explore our [office partition removal in Dubai](/office-partition-removal-dubai/), [ceiling tile disposal in Dubai](/ceiling-tile-disposal-dubai/), or dedicated [commercial waste management service in Dubai](/services/commercial-waste-management/).
+To clear wider commercial assets alongside your fit-out demolition, explore our [office partition removal in Dubai](/office-partition-removal-dubai/), [ceiling tile disposal in Dubai](/ceiling-tile-disposal-dubai/), or dedicated [commercial waste management service in Dubai](/services/commercial-waste-management/). Joinery, plywood and timber framing are covered in our [wood waste removal guide](/wood-waste-removal-dubai/).
 
 ## Major commercial districts we serve across Dubai
 

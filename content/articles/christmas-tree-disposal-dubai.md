@@ -108,7 +108,7 @@ Real and artificial trees go to different places, which is why they need to be s
 - **Real trees** are organic, so a clean, undecorated tree can be treated as green waste along with other garden waste.
 - **Artificial trees** are usually PVC or PE plastic needles on a metal frame, sometimes with built-in wiring. They can't be composted. We separate the metal stand and frame for recycling whenever possible, and the rest goes to approved disposal sites.
 
-If you're also clearing the garden after the winter season, our [garden waste removal guide](/garden-waste-removal-dubai/) explains how we handle palm fronds, cuttings and soil. All of this is booked through our [yard and garden waste cleanup service in Dubai](/services/yard-garden-waste-cleanup/).
+If you're pruning at the same time, our [tree branch removal guide](/tree-branch-removal-dubai/) covers larger limbs and logs. For a wider garden clear-out after the winter season, our [garden waste removal guide](/garden-waste-removal-dubai/) explains how we handle palm fronds, cuttings and soil. All of this is booked through our [yard and garden waste cleanup service in Dubai](/services/yard-garden-waste-cleanup/).
 
 ## Which areas do we cover?
 

@@ -76,7 +76,7 @@ Excavated backyard ponds require complete clearing of water containment material
 - Submerged biological filter chambers, external bead filters, and UV steriliser canisters
 - Tons of river pebbles, volcanic pumice bio-media, and decorative boundary coping stones
 
-If your pond removal leaves surplus excavation soil or gravel piles that need clearing, consult our specialised [garden soil removal in Dubai](/garden-soil-removal-dubai/) service.
+If your pond removal leaves surplus excavation soil or gravel piles that need clearing, consult our specialised [garden soil removal in Dubai](/garden-soil-removal-dubai/) service. For trees and palms cut back to reach the feature, see [tree branch removal in Dubai](/tree-branch-removal-dubai/).
 
 ### Modern water walls and sheer descent features
 

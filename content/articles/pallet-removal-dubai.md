@@ -42,7 +42,7 @@ Whether you have twenty broken Euro pallets cluttering a loading bay in [Al Quoz
 3. **On-site loading and clearance:** Our crew arrives with heavy-duty commercial transport vehicles. We dismantle unstable stacks, manually load all timber skids and broken boards, sweep up loose splinters and debris, and secure the cargo for highway transit.
 4. **Licensed sorting and recycling:** Pallets are transported to certified processing and recycling facilities. Usable units are separated for reconditioning, while splintered timber is sent to licensed wood recyclers for conversion into industrial mulch or biofuel.
 
-If your facility also needs to clear out obsolete warehouse racking, damaged inventory, or surplus packaging alongside pallet piles, you can coordinate a complete clear-out with our [warehouse waste removal service](/warehouse-waste-removal-dubai/).
+If your facility also needs to clear out obsolete warehouse racking, damaged inventory, or surplus packaging alongside pallet piles, you can coordinate a complete clear-out with our [warehouse waste removal service](/warehouse-waste-removal-dubai/). For timber beyond pallets, such as crates, plywood and offcuts, see our guide to [wood waste removal in Dubai](/wood-waste-removal-dubai/).
 
 ![Commercial transport and collection vehicles handling pallet removal in Dubai](/wp-content/uploads/2026/02/Delivery-Truck-Scene.png)
 
