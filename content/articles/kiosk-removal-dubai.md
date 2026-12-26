@@ -44,7 +44,7 @@ Our licensed [commercial waste management in Dubai](/services/commercial-waste-m
 3. **Overnight dismantling and careful concourse extraction:** Arriving at the designated mall loading bay at 11:00 PM, our crew lays protective floor coverings, unfastens counters, de-glazes display showcases, unbolts chassis anchors, and wheels components out using non-marking dollies.
 4. **Concourse sweep and licensed recycling transport:** We sweep the retail concourse clean, remove residual floor tape or silicone adhesives, and transport all sorted timber, glass, steel, aluminium, and cabling to licensed recovery facilities in Al Quoz for eco-friendly recycling.
 
-If your commercial handover also involves decommissioning larger retail spaces or display features, you can easily pair this service with our [shop clearance in Dubai](/shop-clearance-dubai/), [signage removal in Dubai](/signage-removal-dubai/), or [exhibition stand disposal in Dubai](/exhibition-stand-disposal-dubai/).
+If your commercial handover also involves decommissioning larger retail spaces or display features, you can easily pair this service with our [shop clearance in Dubai](/shop-clearance-dubai/), [signage removal in Dubai](/signage-removal-dubai/), or [exhibition stand disposal in Dubai](/exhibition-stand-disposal-dubai/). If the unit is screened off while you work, our [hoarding removal guide](/hoarding-removal-dubai/) covers taking the barrier down.
 
 ## Types of retail kiosks and commercial displays we dismantle
 

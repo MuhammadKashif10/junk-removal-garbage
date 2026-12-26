@@ -50,7 +50,7 @@ If your property overhaul includes discarding older fixtures or fitted cabinetry
 
 Home remodelling, kitchen upgrades, and commercial fit-outs create diverse waste streams spanning heavy minerals, lightweight synthetic boards, and architectural metals. Our crews are trained to clear all non-hazardous site materials:
 
-- **Masonry, screed, and ceramics:** Smashed floor and wall tiles, ceramic porcelain offcuts, bathroom screed, marble offcuts, bricks, and concrete blocks.
+- **Masonry, screed, and ceramics:** Smashed floor and wall tiles, ceramic porcelain offcuts, bathroom screed, marble offcuts, bricks, and concrete blocks. For driveway and patio pavers, see our guide to [interlock removal in Dubai](/interlock-removal-dubai/).
 - **Drywall and ceiling systems:** Gypsum plasterboard panels, ceiling tiles, metal stud framing, aluminium furring channels, and acoustic insulation batts.
 - **Carpentry and joinery waste:** Timber studs, skirting boards, architraves, MDF panelling, laminate flooring underlay, and damaged wooden doors.
 - **Sanitaryware and plumbing remnants:** Porcelain sinks, cracked toilet bowls, acrylic shower pans, PVC drainage pipes, and brass mixer taps. Our guide to [sanitary ware disposal in Dubai](/sanitary-ware-disposal-dubai/) covers how bathroom fixtures are prepared and collected.
