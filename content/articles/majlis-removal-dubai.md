@@ -104,7 +104,7 @@ At Shanan Junk Removal, sustainable waste management is fundamental to our servi
 - **Timber deck recycling:** Solid timber framing and composite deck boards are diverted to licensed wood processing facilities to be converted into industrial mulch or composite board feedstock.
 - **Responsible textile management:** Heavy synthetic PVC canvases that have deteriorated under UV radiation are separated from metallic eyelets and delivered to municipal-approved waste management facilities in full compliance with [Law No. 18 of 2024 Regulating Waste Management](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20(18)%20of%202024%20Regulating%20Waste%20Management.html).
 
-To clear wider garden and landscape waste alongside your majlis, explore our dedicated [yard and garden waste cleanup service in Dubai](/services/yard-garden-waste-cleanup/), [pergola removal in Dubai](/pergola-removal-dubai/), [garden shed removal in Dubai](/garden-shed-removal-dubai/), or [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/).
+To clear wider garden and landscape waste alongside your majlis, explore our dedicated [yard and garden waste cleanup service in Dubai](/services/yard-garden-waste-cleanup/), [pergola removal in Dubai](/pergola-removal-dubai/), [garden shed removal in Dubai](/garden-shed-removal-dubai/), or [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/). If there's a built-in barbecue or counter beside it, our guide to [outdoor kitchen removal in Dubai](/outdoor-kitchen-removal-dubai/) explains how that comes out.
 
 ## Key residential villa communities we serve across Dubai
 

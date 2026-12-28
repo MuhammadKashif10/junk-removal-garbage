@@ -102,7 +102,7 @@ A few minutes of preparation before our crew arrives keeps the pickup fast and a
 
 A commercial vending machine is a mix of heavy sheet steel, copper wiring, aluminium cooling fins, tempered glass, and electronic payment and control boards. Simply dumping a machine in general waste wastes recoverable materials and risks environmental penalties.
 
-Once collected, machines are transported to licensed processing facilities in Dubai where materials are separated responsibly. Steel cabinets and aluminium frames go to scrap metal recyclers, while printed circuit boards, card readers, and wiring harnesses are routed through proper [e-waste disposal in Dubai](/e-waste-disposal-dubai/) channels.
+Once collected, machines are transported to licensed processing facilities in Dubai where materials are separated responsibly. Steel cabinets and aluminium frames go to scrap metal recyclers, while printed circuit boards, card readers, and wiring harnesses are routed through proper [e-waste disposal in Dubai](/e-waste-disposal-dubai/) channels. If old copiers and printers are leaving the same office, see our guide to [photocopier disposal in Dubai](/photocopier-disposal-dubai/).
 
 ## Areas we cover across Dubai
 

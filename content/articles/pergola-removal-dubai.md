@@ -44,7 +44,7 @@ Our specialized garden clearing team at [yard and garden waste cleanup in Dubai]
 3. **Controlled dismantling and site protection:** Our trained crew arrives equipped with scaffolding ladders, cordless impact drivers, reciprocating saws, and angle grinders. We systematically detach roof rafters, support purlins, and vertical posts from top to bottom, keeping your landscaping and swimming pool surrounds completely protected.
 4. **Responsible loading and material recycling:** We carry all timber beams, aluminium struts, polycarbonate sheets, and fixings to our transport vehicles, sweeping your patio clean of loose sawdust, nails, and masonry dust before hauling materials to certified Dubai recycling facilities.
 
-If your garden renovation also involves clearing out rotten storage sheds or weathered outdoor loungers, you can easily combine your collection with our dedicated [garden shed removal in Dubai](/garden-shed-removal-dubai/) and [outdoor furniture removal service](/outdoor-furniture-removal-dubai/).
+If your garden renovation also involves clearing out rotten storage sheds or weathered outdoor loungers, you can easily combine your collection with our dedicated [garden shed removal in Dubai](/garden-shed-removal-dubai/) and [outdoor furniture removal service](/outdoor-furniture-removal-dubai/). Where the pergola covers a built-in barbecue or bar, see our [outdoor kitchen removal guide](/outdoor-kitchen-removal-dubai/) as well.
 
 ## What types of pergolas, gazebos, and shade structures do we remove?
 
