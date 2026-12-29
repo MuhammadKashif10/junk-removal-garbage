@@ -6,8 +6,8 @@ date: 2026-11-11
 topic: commercial
 primaryKeyword: "showroom clearance dubai"
 tags: ["showroom clearance dubai", "retail showroom de-fit", "commercial display removal", "store clearance dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial retail space during de-fit and clearance representing showroom clearance Dubai"
+image: /images/blog/sofa-disposal-dubai.webp
+imageAlt: "Two crew members carrying a grey sofa through a glass-fronted lobby during a showroom clearance in Dubai"
 service: /services/commercial-waste-management/
 areas: [/al-quoz/, /al-barsha/, /junk-removal-business-bay/, /downtown-dubai/]
 draft: false

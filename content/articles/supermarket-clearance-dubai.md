@@ -7,8 +7,8 @@ updated: 2026-12-23
 topic: commercial
 primaryKeyword: "supermarket clearance dubai"
 tags: ["supermarket clearance dubai", "grocery store clearance dubai", "commercial retail defit", "retail shelving disposal"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial transport and clearance equipment representing supermarket clearance Dubai"
+image: /images/blog/warehouse-waste-removal-dubai.webp
+imageAlt: "Forklift moving stacked boxes through a large storage hall, similar to the stockroom stage of a supermarket clearance in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /al-barsha/, /junk-removal-deira/]
 draft: false

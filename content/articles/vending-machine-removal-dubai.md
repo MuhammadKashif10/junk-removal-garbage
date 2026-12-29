@@ -6,8 +6,8 @@ date: 2026-11-25
 topic: commercial
 primaryKeyword: "vending machine removal dubai"
 tags: ["vending machine removal dubai", "commercial appliance disposal dubai", "office clearance dubai", "e-waste disposal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Vending machine removal in Dubai from a commercial office lobby and business centre"
+image: /images/blog/balcony-junk-removal-dubai-2.webp
+imageAlt: "Crew member wheeling a loaded trolley past service lifts, the route used for vending machine removal in Dubai buildings"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /junk-removal-difc/, /dubai-marina/]
 summary:

@@ -6,8 +6,8 @@ date: 2026-11-04
 topic: commercial
 primaryKeyword: "kiosk removal dubai"
 tags: ["kiosk removal dubai", "mall kiosk de-fit dubai", "retail pop-up removal dubai", "commercial display stand removal"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial shopping centre concourse representing retail kiosk removal Dubai"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Two crew members loading boards and pallets into a pickup, the kind of load left after kiosk removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /junk-removal-difc/, /dubai-marina/]
 draft: false

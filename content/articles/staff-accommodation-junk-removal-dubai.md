@@ -6,8 +6,8 @@ date: 2026-11-18
 topic: commercial
 primaryKeyword: "staff accommodation junk removal dubai"
 tags: ["staff accommodation junk removal dubai", "labour camp clearance dubai", "commercial junk removal", "bunk bed removal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial team loading metal bunk beds and mattresses during staff accommodation junk removal in Dubai"
+image: /images/blog/bed-and-mattress-removal-dubai-2.webp
+imageAlt: "Crew member dismantling a bed frame beside a wrapped mattress during staff accommodation junk removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/al-quoz/, /junk-removal-dubai-investments-park/, /junk-removal-jebel-ali/, /junk-removal-al-qusais/]
 summary:

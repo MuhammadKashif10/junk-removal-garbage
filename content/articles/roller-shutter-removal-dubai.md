@@ -6,8 +6,8 @@ date: 2026-11-26
 topic: commercial
 primaryKeyword: "roller shutter removal dubai"
 tags: ["roller shutter removal dubai", "garage door removal dubai", "shopfront shutter disposal dubai", "commercial waste removal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Roller shutter removal in Dubai from a commercial shopfront and warehouse bay"
+image: /images/blog/storage-unit-cleanout-dubai.webp
+imageAlt: "Two crew members carrying boxes past a row of roller shutter doors, the type of door handled in roller shutter removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/al-quoz/, /junk-removal-deira/, /junk-removal-business-bay/, /al-barsha/]
 summary:

@@ -7,8 +7,8 @@ updated: 2026-12-25
 topic: commercial
 primaryKeyword: "pharmacy clearance dubai"
 tags: ["pharmacy clearance dubai", "retail de-fit dubai", "medical cabinet disposal", "commercial dispensary clearance"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Spacious commercial retail premises representing professional pharmacy clearance Dubai"
+image: /images/blog/storage-unit-cleanout-dubai.webp
+imageAlt: "Two crew members carrying plastic storage boxes out of a stockroom unit, similar to a pharmacy clearance in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /al-barsha/, /junk-removal-deira/]
 draft: false

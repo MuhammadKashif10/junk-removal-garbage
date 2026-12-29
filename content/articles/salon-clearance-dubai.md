@@ -7,8 +7,8 @@ updated: 2026-12-23
 topic: commercial
 primaryKeyword: "salon clearance dubai"
 tags: ["salon clearance dubai", "beauty salon cleanout dubai", "spa equipment disposal dubai", "commercial clearance dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial interior clearance representing salon clearance in Dubai"
+image: /images/blog/carpet-disposal-dubai.webp
+imageAlt: "Two crew members carrying a rolled carpet out of an emptied unit during a salon clearance in Dubai"
 service: /services/commercial-waste-management/
 areas: [/junk-removal-business-bay/, /dubai-marina/, /al-barsha/, /downtown-dubai/]
 draft: false

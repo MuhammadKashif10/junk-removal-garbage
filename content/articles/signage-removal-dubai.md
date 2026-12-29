@@ -6,8 +6,8 @@ date: 2026-11-03
 topic: commercial
 primaryKeyword: "signage removal dubai"
 tags: ["signage removal dubai", "storefront sign removal dubai", "commercial sign de-fit dubai", "retail de-fit dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial building facade representing storefront signage removal Dubai"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Crew loading flat boards and mixed materials into a pickup outside a commercial unit after signage removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /junk-removal-difc/, /dubai-marina/]
 draft: false

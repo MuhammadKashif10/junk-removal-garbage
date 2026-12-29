@@ -6,8 +6,8 @@ date: 2026-10-29
 topic: commercial
 primaryKeyword: "office partition removal dubai"
 tags: ["office partition removal dubai", "cubicle removal dubai", "glass partition removal dubai", "commercial waste management dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial high-rise interior highlighting office partition removal in Dubai"
+image: /images/blog/carpet-disposal-dubai-2.webp
+imageAlt: "Worker clearing old flooring in an office with glass partitions, a common stage of office partition removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/junk-removal-business-bay/, /junk-removal-difc/, /downtown-dubai/]
 draft: false

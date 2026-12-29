@@ -6,8 +6,8 @@ date: 2026-11-02
 topic: commercial
 primaryKeyword: "clinic clearance dubai"
 tags: ["clinic clearance dubai", "medical clinic cleanout dubai", "dental clinic de-fit dubai", "commercial clearance dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Modern commercial interior representing clinic clearance in Dubai"
+image: /images/blog/balcony-junk-removal-dubai-2.webp
+imageAlt: "Crew member moving furniture and boxes on a trolley past service lifts during a clinic clearance in Dubai"
 service: /services/commercial-waste-management/
 areas: [/junk-removal-business-bay/, /downtown-dubai/, /dubai-marina/, /al-barsha/]
 draft: false

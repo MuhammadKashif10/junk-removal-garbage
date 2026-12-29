@@ -6,8 +6,8 @@ date: 2026-11-20
 topic: commercial
 primaryKeyword: "commercial kitchen equipment removal dubai"
 tags: ["commercial kitchen equipment removal dubai", "restaurant kitchen de-fit dubai", "commercial catering waste disposal dubai", "commercial junk removal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial kitchen equipment removal in Dubai showing heavy stainless steel appliances and prep tables staged for clearance"
+image: /images/blog/appliance-removal-services-dubai-2.webp
+imageAlt: "Technician disconnecting an appliance from its water supply before commercial kitchen equipment removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /dubai-marina/, /al-barsha/]
 summary:

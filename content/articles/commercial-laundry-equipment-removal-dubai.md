@@ -6,8 +6,8 @@ date: 2026-11-27
 topic: commercial
 primaryKeyword: "commercial laundry equipment removal dubai"
 tags: ["commercial laundry equipment removal dubai", "industrial washer disposal dubai", "commercial waste removal dubai", "scrap metal removal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial laundry equipment removal in Dubai from a hotel and industrial laundry room"
+image: /images/blog/appliance-removal-services-dubai-2.webp
+imageAlt: "Technician disconnecting the hoses of a washing machine, the first step before commercial laundry equipment removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/al-quoz/, /al-barsha/, /junk-removal-business-bay/, /downtown-dubai/]
 summary:

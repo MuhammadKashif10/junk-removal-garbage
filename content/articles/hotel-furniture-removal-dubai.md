@@ -7,8 +7,8 @@ updated: 2026-12-28
 topic: commercial
 primaryKeyword: "hotel furniture removal dubai"
 tags: ["hotel furniture removal dubai", "commercial junk removal dubai", "hospitality clearance dubai", "office furniture disposal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial logistics truck staged at a hotel service dock for hotel furniture removal in Dubai"
+image: /images/blog/sofa-disposal-dubai.webp
+imageAlt: "Two crew members carrying a sofa through a marble lobby during hotel furniture removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/downtown-dubai/, /junk-removal-business-bay/, /palm-jumeirah/]
 draft: false

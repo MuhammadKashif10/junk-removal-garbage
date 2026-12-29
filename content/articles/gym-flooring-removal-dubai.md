@@ -6,8 +6,8 @@ date: 2026-11-14
 topic: commercial
 primaryKeyword: "gym flooring removal dubai"
 tags: ["gym flooring removal dubai", "rubber gym tile disposal", "fitness studio clearance", "gym mat removal dubai"]
-image: /wp-content/uploads/2026/08/commercial.webp
-imageAlt: "Commercial fitness studio space being cleared of rubber flooring for gym flooring removal Dubai"
+image: /images/blog/carpet-disposal-dubai-2.webp
+imageAlt: "Worker lifting old floor covering with a scraper beside a stack of removed tiles during gym flooring removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/dubai-marina/, /al-barsha/, /downtown-dubai/, /junk-removal-dubai-hills-estate/]
 draft: false
