@@ -54,7 +54,7 @@ We remove every common size and type:
 - **Mattress toppers**, old pillows and bulky bedding sets
 - **Hotel and serviced-apartment mattresses** in bulk
 
-If you're replacing more than the bed, we can take wardrobes, bedside tables and other furniture in the same visit through our [furniture and appliance disposal service](/services/furniture-appliance-disposal/).
+If you're replacing more than the bed, we can take wardrobes, bedside tables and other furniture in the same visit through our [furniture and appliance disposal service](/services/furniture-appliance-disposal/). A bedroom safe needs its own plan, because of the weight: see our guide to [safe removal in Dubai](/safe-removal-dubai/).
 
 ## Why old mattresses are hard to get rid of
 

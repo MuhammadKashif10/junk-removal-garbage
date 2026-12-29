@@ -92,7 +92,7 @@ Avoid assuming a business office is covered by a service described for individua
 
 For a [Downtown Dubai office](/downtown-dubai/), ask management for the service lift and loading bay rules. For a workshop or business near [Al Quoz](/al-quoz/), describe the vehicle entrance and whether the devices are on shelves, pallets or an upper floor. These details are more useful than the area name alone.
 
-Our [furniture and appliance disposal service](/services/furniture-appliance-disposal/) can be the right contact point for a home load that includes electrical items. If the job is a whole workplace, our [office clearance guide](/office-cleanout-dubai-complete-commercial-clearing-service/) shows how to coordinate the larger move. In either case, identify electronics separately so the crew knows what to expect.
+Our [furniture and appliance disposal service](/services/furniture-appliance-disposal/) can be the right contact point for a home load that includes electrical items. If the job is a whole workplace, our [office clearance guide](/office-cleanout-dubai-complete-commercial-clearing-service/) shows how to coordinate the larger move, and our [safe removal guide](/safe-removal-dubai/) covers old office safes with electronic locks. In either case, identify electronics separately so the crew knows what to expect.
 
 ## What affects the collection price?
 
