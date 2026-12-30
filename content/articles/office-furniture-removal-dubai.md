@@ -70,7 +70,7 @@ Typical collections include:
 
 State whether cabinets are empty and whether keys are available. Flag glass table tops, stone counters, tall shelving and loaded compact-storage systems. A photo of a closed cupboard does not show its weight or contents.
 
-For a full property clearance involving general clutter, store rooms and mixed commercial items, read our [office clearance guide](/office-cleanout-dubai-complete-commercial-clearing-service/). This article focuses specifically on furniture. If the refit also includes old ceiling ductwork, our [AC duct removal guide](/ac-duct-removal-dubai/) covers that part.
+For a full property clearance involving general clutter, store rooms and mixed commercial items, read our [office clearance guide](/office-cleanout-dubai-complete-commercial-clearing-service/). This article focuses specifically on furniture. If the refit also includes old ceiling ductwork, our [AC duct removal guide](/ac-duct-removal-dubai/) covers that part. For display furniture and glass cases, see our guide to [showroom clearance in Dubai](/showroom-clearance-dubai/).
 
 ## What should stay out of the furniture load?
 

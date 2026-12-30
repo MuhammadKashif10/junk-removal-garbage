@@ -108,6 +108,7 @@ An office clear-out usually needs a crew to carry items from the premises, coord
 - [Office partition removal](/office-partition-removal-dubai/): glass, gypsum and demountable partitions before a handover.
 - [Office relocation junk removal](/office-relocation-junk-removal-dubai/): clearing what a business isn't taking to the new office.
 - [Company liquidation office clearance](/company-liquidation-office-clearance-dubai/): emptying the premises when a business closes.
+- [Showroom clearance](/showroom-clearance-dubai/): display plinths, glass cases, lighting and counters from a customer-facing space.
 
 For regular or larger commercial collections, see our [commercial waste management service](/services/commercial-waste-management/).
 
