@@ -6,8 +6,8 @@ date: 2026-11-06
 topic: furniture-appliances
 primaryKeyword: "water damaged furniture removal dubai"
 tags: ["water damaged furniture removal dubai", "flooded furniture disposal", "wet sofa removal dubai", "ruined mattress disposal"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Moving crew handling water damaged furniture removal Dubai in a residential apartment"
+image: /images/blog/piano-removal-dubai.webp
+imageAlt: "Two crew members carrying a worn sofa along a garden path during water damaged furniture removal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/dubai-marina/, /jumeirah-village-circle/, /downtown-dubai/, /arabian-ranches/]
 draft: false

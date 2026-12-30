@@ -6,8 +6,8 @@ date: 2026-10-12
 topic: guides
 primaryKeyword: "bulky waste removal dubai"
 tags: ["bulky waste removal dubai", "dubai municipality bulky waste", "junk removal dubai", "furniture disposal dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Junk removal crew carrying old furniture out of a Dubai apartment"
+image: /images/blog/junk-removal-services-in-dubai-a-complete-guide-for-homes-businesses.webp
+imageAlt: "Two crew members wheeling an old sofa to a pickup beside Dubai Marina, an example of private bulky waste removal in Dubai"
 service: /services/household-junk-removal/
 areas: [/dubai-marina/, /jumeirah-village-circle/, /palm-jumeirah/, /arabian-ranches/]
 summary:

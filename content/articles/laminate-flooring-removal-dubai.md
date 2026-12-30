@@ -6,8 +6,8 @@ date: 2026-11-11
 topic: construction-waste
 primaryKeyword: "laminate flooring removal dubai"
 tags: ["laminate flooring removal dubai", "parquet floor removal dubai", "wooden flooring disposal dubai", "flooring uplift dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Spacious apartment interior during renovation representing laminate flooring removal Dubai"
+image: /images/blog/carpet-disposal-dubai.webp
+imageAlt: "Crew clearing a bare Dubai apartment with exposed floors, the stage reached after laminate flooring removal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/dubai-marina/, /jumeirah-village-circle/, /downtown-dubai/, /al-barsha/]
 draft: false

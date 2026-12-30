@@ -6,8 +6,8 @@ date: 2026-11-18
 topic: commercial
 primaryKeyword: "holiday home junk removal dubai"
 tags: ["holiday home junk removal dubai", "airbnb junk removal dubai", "short term rental clearance", "furniture removal dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Living room and bedroom furnishings cleared during holiday home junk removal in Dubai"
+image: /images/blog/bed-and-mattress-removal-dubai.webp
+imageAlt: "Two crew members carrying a wrapped mattress to the lift during holiday home junk removal in Dubai"
 service: /services/commercial-waste-management/
 areas: [/dubai-marina/, /palm-jumeirah/, /downtown-dubai/, /junk-removal-jbr/]
 summary:

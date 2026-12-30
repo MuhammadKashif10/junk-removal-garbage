@@ -6,8 +6,8 @@ date: 2026-11-17
 topic: home-cleanouts
 primaryKeyword: "downsizing junk removal dubai"
 tags: ["downsizing junk removal dubai", "villa to apartment move", "decluttering dubai", "house clearance dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Surplus living room furniture and boxed items prepared for downsizing junk removal in Dubai"
+image: /images/blog/student-move-out-junk-removal-dubai.webp
+imageAlt: "Two people lifting a sofa among cardboard boxes while sorting furniture for downsizing junk removal in Dubai"
 service: /services/household-junk-removal/
 areas: [/the-meadows-springs/, /arabian-ranches/, /dubai-marina/, /downtown-dubai/]
 summary:

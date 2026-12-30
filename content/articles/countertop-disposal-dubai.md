@@ -7,8 +7,8 @@ updated: 2026-12-24
 topic: construction-waste
 primaryKeyword: "countertop disposal dubai"
 tags: ["countertop disposal dubai", "granite countertop removal dubai", "quartz slab disposal dubai", "kitchen counter removal dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Modern kitchen renovation interior representing countertop disposal Dubai with clear work surfaces"
+image: /images/blog/construction-waste-disposal-rules-dubai.webp
+imageAlt: "Crew loading boards and renovation waste into a pickup, the final step of countertop disposal in Dubai"
 service: /services/construction-waste-removal/
 areas: [/dubai-marina/, /downtown-dubai/, /junk-removal-business-bay/, /al-barsha/]
 draft: false

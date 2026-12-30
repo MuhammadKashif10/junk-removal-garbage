@@ -6,8 +6,8 @@ date: 2026-11-25
 topic: furniture-appliances
 primaryKeyword: "sauna removal dubai"
 tags: ["sauna removal dubai", "home sauna disposal dubai", "steam room removal dubai", "villa handover junk removal"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Sauna removal in Dubai showing careful residential dismantling and room clearance"
+image: /images/blog/bed-and-mattress-removal-dubai-2.webp
+imageAlt: "Crew member taking apart a wooden frame on a dust sheet, similar to the timber dismantling in sauna removal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/palm-jumeirah/, /junk-removal-emirates-hills/, /arabian-ranches/, /dubai-marina/]
 summary:

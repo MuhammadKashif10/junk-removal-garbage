@@ -6,8 +6,8 @@ date: 2026-11-30
 topic: furniture-appliances
 primaryKeyword: "massage chair removal dubai"
 tags: ["massage chair removal dubai", "heavy furniture disposal dubai", "e-waste disposal dubai", "furniture removal dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Massage chair removal in Dubai from a residential apartment living room"
+image: /images/blog/sofa-disposal-dubai-2.webp
+imageAlt: "Crew member lifting a bulky padded armchair into a pickup, similar to a massage chair removal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/dubai-marina/, /palm-jumeirah/, /downtown-dubai/, /arabian-ranches/]
 summary:

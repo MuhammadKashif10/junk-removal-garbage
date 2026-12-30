@@ -6,8 +6,8 @@ date: 2026-11-04
 topic: home-cleanouts
 primaryKeyword: "basement cleanout dubai"
 tags: ["basement cleanout dubai", "villa basement junk removal", "underground storage cleanout dubai", "subterranean clutter removal"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Residential basement storage clearance representing basement cleanout Dubai"
+image: /images/blog/storage-unit-cleanout-dubai.webp
+imageAlt: "Two crew members carrying plastic storage boxes out of a packed storage room, similar to a basement cleanout in Dubai"
 service: /services/household-junk-removal/
 areas: [/arabian-ranches/, /the-meadows-springs/, /palm-jumeirah/, /junk-removal-emirates-hills/]
 draft: false

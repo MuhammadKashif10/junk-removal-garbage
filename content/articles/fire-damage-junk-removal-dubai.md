@@ -6,8 +6,8 @@ date: 2026-11-23
 topic: home-cleanouts
 primaryKeyword: "fire damage junk removal dubai"
 tags: ["fire damage junk removal dubai", "fire damage cleanout dubai", "soot damaged furniture removal dubai", "residential junk removal dubai"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Fire damage junk removal in Dubai showing clearance of charred furniture, scorched building fixtures, and soot-damaged residential debris"
+image: /images/blog/laboratory-clearance-dubai.webp
+imageAlt: "Damaged room with peeling walls and discarded equipment, similar to a property needing fire damage junk removal in Dubai"
 service: /services/household-junk-removal/
 areas: [/dubai-marina/, /jumeirah-village-circle/, /downtown-dubai/, /arabian-ranches/]
 summary:

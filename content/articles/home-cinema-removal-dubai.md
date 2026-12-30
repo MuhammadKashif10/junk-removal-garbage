@@ -6,8 +6,8 @@ date: 2026-11-26
 topic: furniture-appliances
 primaryKeyword: "home cinema removal dubai"
 tags: ["home cinema removal dubai", "media room clearance dubai", "home theatre disposal dubai", "villa handover junk removal"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Home cinema removal in Dubai showing careful dismantling of villa media room seating and fixtures"
+image: /images/blog/sofa-disposal-dubai-2.webp
+imageAlt: "Crew member loading a large armchair into a pickup outside Dubai villas during a home cinema removal in Dubai"
 service: /services/furniture-appliance-disposal/
 areas: [/palm-jumeirah/, /junk-removal-emirates-hills/, /arabian-ranches/, /junk-removal-dubai-hills-estate/]
 summary:

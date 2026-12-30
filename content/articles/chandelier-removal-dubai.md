@@ -7,8 +7,8 @@ updated: 2026-12-23
 topic: furniture-appliances
 primaryKeyword: "chandelier removal dubai"
 tags: ["chandelier removal dubai", "light fixture disposal", "crystal chandelier dismantling", "high ceiling lighting removal"]
-image: /wp-content/uploads/2026/08/apartment-junk-removal.webp
-imageAlt: "Spacious high ceiling villa interior representing professional chandelier removal Dubai"
+image: /images/blog/sofa-disposal-dubai.webp
+imageAlt: "Crew working in a high-ceilinged marble lobby, the kind of space where chandelier removal in Dubai needs planning"
 service: /services/furniture-appliance-disposal/
 areas: [/palm-jumeirah/, /arabian-ranches/, /the-meadows-springs/, /al-barsha/]
 draft: false
