@@ -84,7 +84,7 @@ If you can't agree on deductions, try to settle it in writing first. Unresolved 
 
 Decide early what you're taking, selling and leaving, then book a clear-out for the rest a few days before the final inspection.
 
-- **Sell or ship first.** Anything worth selling needs two or three weeks on the market.
+- **Sell or ship first.** List anything worth selling as early as you can. Our guide on whether to [sell or dispose of old furniture](/sell-or-dispose-furniture-dubai/) helps you decide.
 - **Check what belongs to the landlord.** In furnished properties, the beds, wardrobes and appliances may be the landlord's. Leave them in place.
 - **Don't forget hidden spaces.** Storerooms, maid's rooms, balconies, lofts and villa garages fill up quietly.
 - **Book the building first.** Most towers need a move-out permit and service lift booking; villa communities may need the crew registered at the gate.

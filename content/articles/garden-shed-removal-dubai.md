@@ -44,7 +44,7 @@ Our professional team at [yard and garden waste cleanup in Dubai](/services/yard
 3. **Safe on-site dismantling and loading:** Our team arrives with specialized tools, safety gloves, and heavy-duty dollies. We methodically dismantle the roof, side walls, framing, and base floor. We carry the panels through your villa side gate to our truck and sweep the ground clear of screws and loose debris.
 4. **Environmentally responsible disposal:** We transport all materials to licensed waste segregation and recycling centres. Steel and aluminium panels are processed for scrap metal recycling, timber is directed to wood recycling processors, and composite plastics are sorted for recovery.
 
-If you are giving your entire backyard a complete seasonal refresh, you can easily combine your shed removal with our comprehensive [garden waste removal](/garden-waste-removal-dubai/) and [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/).
+If you are giving your entire backyard a complete seasonal refresh, you can easily combine your shed removal with our comprehensive [garden waste removal](/garden-waste-removal-dubai/) and [outdoor furniture removal in Dubai](/outdoor-furniture-removal-dubai/). We also have guides to [greenhouse removal](/greenhouse-removal-dubai/) and [above-ground pool removal](/above-ground-pool-removal-dubai/).
 
 ![Dubai garden and outdoor cleanup team carrying out waste removal and property clearing](/wp-content/uploads/2026/01/garden-waste-removal-dubai.png)
 
