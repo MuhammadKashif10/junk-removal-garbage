@@ -52,7 +52,7 @@ Bathroom remodels produce an assortment of heavy metals, delicate ceramics, and 
 
 - **Acrylic and fiberglass bathtubs:** Standard straight tubs, corner bathing units, integrated shower-bath combos, and modern freestanding soaking tubs.
 - **Cast iron and enamelled steel baths:** Heavy vintage clawfoot baths, built-in enameled steel tubs, and sunken alcove bathtubs.
-- **Whirlpool and jacuzzi tubs:** Large multi-jet outdoor hot tubs, indoor hydrotherapy baths, and integrated pump/motor assemblies.
+- **Whirlpool and jacuzzi tubs:** Large multi-jet outdoor hot tubs, indoor hydrotherapy baths, and integrated pump/motor assemblies (see our guide to [jacuzzi removal](/jacuzzi-removal-dubai/)).
 - **Toilets and bidets:** Ceramic WC pans, cistern tanks, wall-hung toilets, and vitreous china bidets.
 - **Basins and vanity units:** Pedestal sinks, undermount porcelain basins, glass vanity bowls, and marble or granite bathroom vanity countertops.
 - **Shower screens and fittings:** Tempered safety glass shower enclosures, sliding aluminium doors, stainless steel shower trays, and chrome mixer taps.

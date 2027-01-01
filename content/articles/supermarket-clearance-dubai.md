@@ -66,7 +66,7 @@ Clearance pricing for grocery retail stores is determined by several core operat
 
 - **Store area and fixture volume:** Clearing a 1,500 sq ft neighbourhood mini-mart involves far fewer truckloads and labour hours than decommissioning a 15,000 sq ft flagship supermarket with extensive perimeter cold cases.
 - **Refrigeration disassembly complexity:** Heavy commercial chillers with remote condenser hookups require careful mechanical unbolting and panel splitting, requiring more crew muscle than lightweight flat-pack wire shelving.
-- **Walk-in cold room removal:** Cold room de-fits require unlocking cam-lock polyurethane foam sandwich panels, dismantling heavy insulated swing doors, and cutting ceiling support rods.
+- **Walk-in cold room removal:** Cold room de-fits require unlocking cam-lock polyurethane foam sandwich panels, dismantling heavy insulated swing doors, and cutting ceiling support rods. Our [cold room removal guide](/cold-room-removal-dubai/) covers the preparation.
 - **Operating curfews and access logistics:** Clearances conducted inside shopping malls (such as Dubai Mall or Mall of the Emirates) during overnight shifts require dedicated logistics to match strict mall security protocols and service elevator availability.
 - **Scrap material sorting:** Clean stainless steel, commercial copper lines, and structural steel gondolas are separated for direct scrap reclamation, helping optimize overall clearance costs.
 

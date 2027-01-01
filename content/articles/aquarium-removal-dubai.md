@@ -45,7 +45,7 @@ Our experienced [furniture and appliance disposal in Dubai](/services/furniture-
 3. **Specialised glass rigging and careful deconstruction:** Our crew arrives equipped with heavy-duty vacuum suction lifters, corner edge protectors, and padded moving blankets. We disconnect dry filtration sumps, unbolt timber or steel cabinets, and safely separate modular components.
 4. **Careful carry-out and responsible disposal:** Using two-man or four-man suction harness teams, we transport the heavy glass tank through hallways and service elevators to our collection vehicle. Materials go to licensed facilities and are recycled whenever possible.
 
-If you are decluttering an entire dining room or living area alongside your aquarium clearance, you can combine your collection with our [dining table removal in Dubai](/dining-table-removal-dubai/) and our [bathtub disposal in Dubai](/bathtub-disposal-dubai/).
+If you are decluttering an entire dining room or living area alongside your aquarium clearance, you can combine your collection with our [dining table removal in Dubai](/dining-table-removal-dubai/) and our [bathtub disposal in Dubai](/bathtub-disposal-dubai/). Clearing an outdoor spa as well? See our [jacuzzi removal guide](/jacuzzi-removal-dubai/).
 
 ## What types of aquariums and aquatic equipment do we clear?
 

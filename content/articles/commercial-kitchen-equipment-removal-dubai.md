@@ -49,7 +49,7 @@ Our commercial clearance specialists follow a systematic operational protocol to
 Our clearance fleet handles the full range of heavy food service and catering machinery:
 
 - **Heavy cooking line machinery:** Commercial combi steamers, convection ovens, 6-burner gas ranges, charbroilers, deep fat fryers, griddles, tilting bratt pans, and conveyor pizza ovens.
-- **Commercial refrigeration and cold rooms:** Reach-in upright chillers, refrigerated prep counters, under-counter drawers, blast chillers, display display cases, and insulated modular cold room panels.
+- **Commercial refrigeration and cold rooms:** Reach-in upright chillers, refrigerated prep counters, under-counter drawers, blast chillers, display display cases, and insulated modular cold room panels (see our guide to [cold room removal](/cold-room-removal-dubai/)).
 - **Stainless steel fabrication and joinery:** Food-grade workbenches, double-bowl commercial sinks, pot racks, over-shelves, chef pass counters, and stainless steel wall splashback sheets.
 - **Commercial warewashing systems:** Pass-through hood dishwashers, under-counter glasswashers, pre-rinse spray sink tables, and sorting tabling.
 - **Ventilation and extraction canopies:** Wall-mounted and island exhaust hoods, stainless baffle filters, extraction fans, and non-greasy ductwork sections.

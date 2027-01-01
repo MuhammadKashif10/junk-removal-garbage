@@ -33,7 +33,7 @@ Indoor flooding from ruptured air conditioning chiller pipes, failed flexible pl
 
 Living with soaked furniture is not simply an aesthetic nuisance. Under Dubai's year-round indoor warmth and coastal humidity, stagnant moisture trapped within upholstered couches and dense foam cushions creates the perfect environment for toxic black mold, mildew, and airborne bacterial growth within 24 to 48 hours. Furthermore, property managers and tower security teams will not allow residents to drag dripping, soiled couches across marble building corridors or into common waste rooms. 
 
-Our professional [furniture and appliance disposal in Dubai](/services/furniture-appliance-disposal/) team delivers fast, respectful, and hygienic clearance. We encapsulate soggy items in protective plastic wraps, protect your building's shared areas, navigate service elevators, and haul everything away for responsible disposal.
+Our professional [furniture and appliance disposal in Dubai](/services/furniture-appliance-disposal/) team delivers fast, respectful, and hygienic clearance. We encapsulate soggy items in protective plastic wraps, protect your building's shared areas, navigate service elevators, and haul everything away for responsible disposal. If the water came from putting out a fire, read our guide to [fire damage junk removal](/fire-damage-junk-removal-dubai/) first.
 
 ## How our water damaged furniture removal process works
 

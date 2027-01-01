@@ -56,7 +56,7 @@ Keep one person available during the visit who knows the keep/remove decisions. 
 | Balcony and garage | Boxes, damaged furniture, general storage junk | Separate chemicals, batteries and gas cylinders |
 | Garden storage | Loose outdoor furniture and non-hazardous clutter | Check access and community rules |
 
-Our [household junk removal service](/services/household-junk-removal/) explains the wider range of home collections. If the main job is a single sofa or bed, the [sofa disposal guide](/sofa-disposal-dubai/) may be more useful than planning a whole-property clearance.
+Our [household junk removal service](/services/household-junk-removal/) explains the wider range of home collections. If the main job is a single sofa or bed, the [sofa disposal guide](/sofa-disposal-dubai/) may be more useful than planning a whole-property clearance. After a fire, start with our [fire damage junk removal guide](/fire-damage-junk-removal-dubai/).
 
 Do not leave an unknown pile for the crew to decide about. Save important papers, passports, keys, medication and valuable items first. If you are clearing a relative's home or a tenanted property, establish who is authorised to make decisions about the contents before booking.
 
