@@ -95,7 +95,7 @@ Dubai Municipality provides a public bulky waste collection service, but it has 
 | **Booking turnaround** | Typically scheduled within 3 to 7 business days | Same-day and next-day appointments available |
 | **Heavy glass & mirror handling** | Often rejected due to breakage safety risks | Safely wrapped and handled by experienced teams |
 
-For more comprehensive guidance on furniture disposal regulations, visit our complete [old furniture removal guide](/old-furniture-removal-dubai/).
+For more comprehensive guidance on furniture disposal regulations, visit our complete [old furniture removal guide](/old-furniture-removal-dubai/). Want to take the wardrobe apart yourself? See [how to dismantle furniture for removal](/dismantle-furniture-for-removal-dubai/).
 
 ## What affects the price of wardrobe disposal in Dubai?
 

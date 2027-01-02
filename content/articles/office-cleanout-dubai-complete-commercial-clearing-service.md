@@ -109,6 +109,7 @@ An office clear-out usually needs a crew to carry items from the premises, coord
 - [Office relocation junk removal](/office-relocation-junk-removal-dubai/): clearing what a business isn't taking to the new office.
 - [Company liquidation office clearance](/company-liquidation-office-clearance-dubai/): emptying the premises when a business closes.
 - [Showroom clearance](/showroom-clearance-dubai/): display plinths, glass cases, lighting and counters from a customer-facing space.
+- [Gym flooring removal](/gym-flooring-removal-dubai/): rubber tiles, mats and turf from a staff gym or fitness studio.
 
 For regular or larger commercial collections, see our [commercial waste management service](/services/commercial-waste-management/).
 

@@ -120,7 +120,7 @@ The main factors are:
 - Whether one load or several are required
 - How narrow the confirmed collection window is
 
-Our [junk removal cost guide](/junk-removal-cost-dubai/) explains how to photograph a job for accurate pricing. We confirm the price before work begins. If the load changes after the crew arrives, the revised scope must be discussed before additional items are taken.
+Our [junk removal cost guide](/junk-removal-cost-dubai/) explains how to photograph a job for accurate pricing. We confirm the price before work begins. To plan the rest of your day, see [how long junk removal takes](/how-long-does-junk-removal-take-dubai/). If the load changes after the crew arrives, the revised scope must be discussed before additional items are taken.
 
 ## Is municipal bulky-waste collection an urgent alternative?
 

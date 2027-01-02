@@ -134,7 +134,7 @@ Our [guide to garbage collection in Dubai](/garbage-pickup-dubai/) explains the 
 
 **The route depends on the material, construction and condition of each item.** We separate recyclable materials whenever possible, but not every upholstered, laminated or damaged piece can follow the same route.
 
-If some pieces are still in good condition, read our guide on whether to [sell or dispose of old furniture in Dubai](/sell-or-dispose-furniture-dubai/) before you book.
+If some pieces are still in good condition, read our guide on whether to [sell or dispose of old furniture in Dubai](/sell-or-dispose-furniture-dubai/) before you book. If you want to take pieces apart first, see [how to dismantle furniture for removal](/dismantle-furniture-for-removal-dubai/).
 
 Do not assume that a broken mixed-material sofa has the same outcome as a metal bed frame. Our [furniture and appliance disposal service](/services/furniture-appliance-disposal/) covers the carrying, loading and responsible handling of bulky items across Dubai. We do not promise a particular recycling outcome for an item before it has been assessed.
 

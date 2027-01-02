@@ -59,7 +59,7 @@ Our removal teams handle all residential and light commercial flooring surfaces,
 
 > **Important:** While our technicians expertly peel floating flooring, acoustic underlays, and adhesive residue, we do not undertake screed leveling, tile re-grouting, or subfloor concrete grinding. Please ensure any personal furniture, rugs, and electronic cords are cleared from the room prior to our scheduled arrival.
 
-If your renovation also involves other interior demolition materials, we can combine flooring clearance with our [carpet disposal in Dubai](/carpet-disposal-dubai/), [drywall disposal in Dubai](/drywall-disposal-dubai/), or [tile disposal in Dubai](/tile-disposal-dubai/) for a single, cost-effective site clearing.
+If your renovation also involves other interior demolition materials, we can combine flooring clearance with our [carpet disposal in Dubai](/carpet-disposal-dubai/), [drywall disposal in Dubai](/drywall-disposal-dubai/), or [tile disposal in Dubai](/tile-disposal-dubai/), or [gym flooring removal](/gym-flooring-removal-dubai/) if there are rubber mats to lift, for a single, cost-effective site clearing.
 
 ## Dubai tenancy handovers and service elevator logistics
 

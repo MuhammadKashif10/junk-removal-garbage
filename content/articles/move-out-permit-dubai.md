@@ -61,6 +61,8 @@ One common hold-up: Property Finder notes that a move-out permit will only be is
 
 The permit usually comes with a set date and time slot for the service lift. Some buildings allocate fixed blocks, often a morning or afternoon, and expect everything to be moved within it.
 
+If your building treats the lift as a separate request, our guide to [service lift booking in Dubai](/service-lift-booking-dubai/) explains how to arrange it.
+
 - **Book early.** End-of-month slots fill fast, as many tenancies end at the same time.
 - **Choose the earliest slot you can.** Starting early leaves buffer time if the job runs long.
 - **Tell security who is coming.** Share the names or company details of movers and junk removal crews.

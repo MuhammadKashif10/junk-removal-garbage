@@ -28,7 +28,7 @@ faq:
 draft: false
 ---
 
-Most junk removal jobs go quickly. The ones that drag on usually have the same causes: nobody booked the lift, the freezer is still full of ice, or someone has to decide on the spot whether the bookcase is staying. Knowing **how to prepare for junk removal** avoids all of that. This guide takes you through it in order, from the first photo to the final check, with the access details that matter in Dubai towers and villa communities.
+Most junk removal jobs go quickly (see [how long junk removal takes](/how-long-does-junk-removal-take-dubai/)). The ones that drag on usually have the same causes: nobody booked the lift, the freezer is still full of ice, or someone has to decide on the spot whether the bookcase is staying. Knowing **how to prepare for junk removal** avoids all of that. This guide takes you through it in order, from the first photo to the final check, with the access details that matter in Dubai towers and villa communities.
 
 ## How do you prepare for junk removal, step by step?
 
@@ -58,7 +58,7 @@ A short video walking through the home works just as well. Add your area, floor,
 
 Ask building management two questions: do we need a permit, and can we book the service lift? Do it as soon as you have a date.
 
-- **Towers.** In areas such as [Dubai Marina](/dubai-marina/) and [Business Bay](/junk-removal-business-bay/), many buildings want a booked service lift and may ask for a permit or the crew's details. Our [move-out permit guide](/move-out-permit-dubai/) explains who issues permits and what they usually ask for.
+- **Towers.** In areas such as [Dubai Marina](/dubai-marina/) and [Business Bay](/junk-removal-business-bay/), many buildings want a booked service lift and may ask for a permit or the crew's details. Our [move-out permit guide](/move-out-permit-dubai/) explains who issues permits and what they usually ask for, and our [service lift booking guide](/service-lift-booking-dubai/) covers reserving the lift.
 - **Villa communities.** In places like [Arabian Ranches](/arabian-ranches/), tell gate security that a vehicle is coming.
 - **Security desk.** Leave the company name, the time slot and your unit number with reception, so the crew isn't kept waiting.
 
